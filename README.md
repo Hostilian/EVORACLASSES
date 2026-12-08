@@ -14,6 +14,8 @@ The active [phone exam tracker](study/exam-sprint.html) now retains an on-screen
 
 ## Start here
 
+- **[Ground-up final-exam study sequence](study/ground-up/README.md)** · 293 notes across five courses, with beginner foundations, worked practice, and scored diagnostics.
+
 - **[Exam sprint phone tracker — 19 Nov 2026](study/exam-sprint.html)**: eleven weeks of five-course exam-oriented checklists, dated project and written exam risk flags, genuine session logging, adjustable 20–40 h target (30–35 h recommended), local backup and optional authenticated sync to the existing private data-only repository. The dated [public task baseline](study/exam-sprint.json) contains no personal receipts. The private evidence register is `Hostilian/EVORA-STUDY-PROGRESS/plan/exam-sprint-2026-11-19.json`. This is **not a live Moodle integration**; the original [daily checklist](study/today.html) remains a separate older 7–8h/week plan.
 
 

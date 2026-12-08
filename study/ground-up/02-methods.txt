@@ -1,0 +1,57 @@
+@01 systems-process | Lectures 01–02 · Introduction and software processes | 18854
+F|What is software engineering?|A systematic approach to building, testing, delivering and evolving software for real needs.
+F|What is a stakeholder?|A person or organization affected by the system or able to influence it.
+F|What is a software process?|The activities used to build and evolve software, including specification, design and implementation, validation and evolution.
+F|What does incremental development mean?|Deliver a working subset, get feedback, and extend the system in successive increments.
+E|A client cannot state all rules upfront. Which process gives an early chance to correct misunderstood requirements?|Incremental development with short feedback cycles. Keep acceptance evidence and revisit requirements as the client learns from each increment.
+E|Classify specifying cancellation rules, implementing the rule, checking it and changing a released rule.|Specification, development, validation, and evolution respectively.
+@02 requirements | Lecture 03 · Requirements engineering | 18855
+F|What is a user requirement?|A capability or constraint expressed at a level users and stakeholders can understand.
+F|What is a system requirement?|A more detailed statement of what the system must implement or how it must behave, suitable for verification.
+F|What is the difference between a functional and a non-functional requirement?|Functional requirements specify behavior. Non-functional requirements constrain qualities or how the system operates, such as accessibility or latency.
+F|What makes a requirement testable?|A reviewer can observe a measurable condition and decide whether the implementation meets it.
+F|What is requirements traceability?|Following a requirement from its source to design, tests and changes so each decision can be explained.
+E|Rewrite “search should be fast” as a proposed measurable requirement.|Example: With 1,000 rooms, return 95% of searches within 500 ms under 100 concurrent users in a stated test environment. Confirm the targets with stakeholders.
+E|“Only managers of the room’s department can reject requests.” Write two acceptance conditions.|Allow a manager of that department to reject a pending request with a reason. Refuse an otherwise valid request from a manager of a different department and preserve state.
+E|The customer gives no cancellation deadline. What goes in the specification?|Record the ambiguity, propose a configurable cutoff and its behavior, mark the rule open for review and trace it to the relevant use case and tests.
+@03 use-cases | Lectures 04–05 · UML and use cases | 18857
+F|What is UML?|A shared visual language for describing software structures and behavior using different kinds of diagrams.
+F|What is a use case?|A description of interactions that let an external actor achieve a goal through the system.
+F|Who or what qualifies as an actor in a use-case diagram?|An external role that interacts with the system. An actor can be a person, a separate system or a service.
+F|What are a precondition and a postcondition?|A precondition describes the required state before the use case. A postcondition describes the system state afterward.
+F|When does UML include fit?|When one use case always incorporates reusable behavior from another. The dependency points from the including case to the included case.
+F|When does UML extend fit?|When optional or conditional behavior is added at an extension point. The dependency points from the extending case to the base case.
+E|Turn “student requests an available room” into a main and an alternative flow.|Main: student gives period and purpose, system validates and records the request, student sees status. Alternative: room is unavailable, system explains and records no approval.
+E|In a use-case diagram, where do users and the software boundary go?|Actors outside the boundary rectangle, named use cases inside, and associations from each actor to the goals it interacts with.
+@04 class-diagrams | Lecture 06 · UML classes | 18858
+F|What is the difference between a class and an object?|A class describes a type's properties and operations. An object is one instance with concrete values and identity.
+F|What does multiplicity 0..* say?|A single instance at the other association end may be related to zero, one or many instances at this end.
+F|What does UML composition usually express?|Whole–part ownership. The filled diamond is at the owning whole, and a part belongs to at most one composite at a time.
+F|Which way does a generalization arrow point?|The hollow triangle points toward the more general type or superclass.
+E|Each booking belongs to one room, while a room can have any number of bookings. Give end multiplicities.|Room end 1 and Booking end 0..*. Read each end from one instance at the opposite end.
+E|Should “remaining stock ≥ 0” be a free-text label on a screen or a system invariant?|A system invariant. It must remain true after every action, including simultaneous requests, regardless of UI behavior.
+@05 dynamic-uml | Lectures 07–08 · Interactions and activities | 18859
+F|What does a sequence diagram show?|Participants and messages ordered vertically through time during a scenario.
+F|What are alt, opt and loop sequence fragments for?|alt shows alternative guarded paths, opt an optional path, and loop a repeating interaction.
+F|What is an activity diagram useful for?|Showing the flow of actions, decisions and potentially parallel branches within a process.
+F|How do a decision and a fork differ in an activity diagram?|A decision selects an outgoing branch using guards. A fork starts concurrent branches that a join can synchronize.
+E|Sketch the main sequence for getting a room by id.|User → controller getRoom(id), controller → service, service → repository, repository returns row, service applies rules, controller returns response. Include an absent-room alternative.
+E|How would you model approve versus reject in an activity diagram?|Use a decision node with [approve] and [reject] guards. In the rejection path record the reason, then merge into the resulting status/notification activity if appropriate.
+@06 agile-config | Lectures 09–11 · Agile, configuration and Git | 18861
+F|What does Agile value in a changing project?|Short feedback loops, working increments, collaboration and adapting plans as evidence changes.
+F|What is a product backlog?|A prioritized, evolving list of work, commonly including features, fixes and other improvements.
+F|What is the difference between a working tree, staging area and commit in Git?|Working tree is your files. Staging selects the next snapshot. A commit records that snapshot with metadata and ancestry.
+F|What is a baseline in configuration management?|An agreed set of versioned items that identifies the starting point for controlled changes.
+F|Why make a small branch for one change?|It isolates a coherent set of edits for review and integration, reducing ambiguity about what changed.
+E|You have two edits and only one belongs in the next commit. Which Git step matters?|Stage only the intended file or hunk, inspect git diff --cached, then commit that selection.
+E|Two team members edit the same lines. How do you handle the merge conflict?|Read both changes and the intended behavior, resolve and stage the combined result, run relevant tests, then complete the merge.
+@07 testing | Lectures 12–13 · Software testing and JUnit | 37636
+F|What is a unit test?|An automated check of a small unit of behavior with controlled inputs and a known expected outcome.
+F|What is the difference between unit and integration tests?|A unit test scopes one small behavior, often with controlled dependencies. Integration checks collaboration between real components.
+F|What are Arrange, Act and Assert?|Set up inputs, run the operation, then compare actual behavior with the expected result.
+F|What does JUnit’s assertThrows check?|That executing the provided operation raises the expected exception type or a compatible subtype.
+F|What is a test double?|A substitute for a dependency during a test. It can supply known data, record calls or simulate failures.
+F|What is test-driven development?|Write a failing test, implement the smallest behavior to pass it, then improve the design while tests stay green.
+E|A rule accepts capacity from 1 through 50 inclusive. Choose boundary tests.|0 rejects, 1 accepts, 50 accepts, and 51 rejects. Add a representative typical positive case if needed.
+E|A test for an expired booking waits 30 actual seconds. How would you make it deterministic?|Inject a controllable clock, use a test timestamp, advance the clock directly and assert the resulting booking state.
+E|Design a test that catches cancellation exactly at a proposed cutoff.|At the exact limit, assert the explicitly chosen inclusive/exclusive rule. Test one instant before and after; check the status and notification side effects.

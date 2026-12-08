@@ -1,0 +1,66 @@
+@01 numeracy | FUC §§5.1–5.2 · Foundations and probability | 16389
+F|How do you turn 35% into a probability?|Divide by 100. 35% = 0.35.
+F|What does ∑ mean?|Add the terms over the indicated index. ∑ from i=1 to 3 of xᵢ means x₁+x₂+x₃.
+F|What do mean, median and standard deviation describe?|Mean is the arithmetic center, median is the middle ordered value, and standard deviation describes spread in the original units.
+F|What is an experiment, outcome and event in probability?|An experiment is a random procedure; an outcome is one possible result; an event is a set of outcomes.
+F|What does “probability of A given B” mean?|Probability of A within outcomes where B occurred. Compute P(A∩B)/P(B) when P(B)>0.
+F|How do independence and mutual exclusion differ?|Independence gives P(A∩B)=P(A)P(B). Mutual exclusion gives P(A∩B)=0. Positive-probability mutually exclusive events are dependent.
+E|Out of 80 students, 20 use software X and 8 of those also use Y. Find P(Y given X).|8/20 = 0.40. The denominator is the 20 students who use X.
+E|A coin is tossed three times. What is P(at least one head)?|1 − P(no heads) = 1 − (1/2)³ = 7/8 for independent fair tosses.
+E|5% of items are defective. A check flags 90% of defective and 10% of sound items. What share of flags are defects?|Use Bayes: 0.05×0.90 / (0.05×0.90 + 0.95×0.10) = 0.045/0.14 ≈ 0.3214.
+@02 variables | FUC modules 2–3 · Random variables, joint distributions and moments | 16389
+F|What is a random variable?|A numeric function of a random outcome, such as the number of heads in tosses.
+F|What are PMF, PDF and CDF?|PMF gives discrete probabilities. PDF is a density whose integral gives continuous probability. CDF gives P(X≤x) in either case.
+F|What does a marginal distribution do?|It gives one variable's distribution by summing or integrating over the other variable or variables.
+F|What does variance measure?|Expected squared deviation around the mean. It equals E(X²)−[E(X)]².
+F|What do covariance and correlation indicate?|Direction of linear co-movement. Correlation divides covariance by both standard deviations and is dimensionless.
+F|What are the first two raw moments?|E(X) and E(X²). The second central moment E[(X−μ)²] is the variance.
+F|What does M′(0) give for a moment generating function that exists near zero?|The mean E(X). M″(0) gives E(X²).
+E|X equals 0 with probability 0.25 and 2 with probability 0.75. Find mean and variance.|E(X)=1.5. E(X²)=3. Var(X)=3−1.5²=0.75.
+E|For density f(x)=2x on 0≤x≤1, find P(X≤0.4).|Integrate from 0 to 0.4: F(0.4)=0.4²=0.16.
+E|P(X=1,Y=0)=0.2 and P(X=1,Y=1)=0.3. Find P(Y=1 given X=1).|P(X=1)=0.5. The conditional probability is 0.3/0.5=0.6.
+E|If Corr(X,Y)=0, are X and Y independent? Give a counterexample.|Not in general. Let X be symmetric over −1,0,1 and Y=X². Their covariance is zero but knowing X determines Y.
+@03 distributions | FUC module 4 · Named distributions and sampling tables | 16389
+F|When do you use Bernoulli, binomial or geometric?|Bernoulli models one trial; binomial counts successes in fixed independent trials of equal p; geometric counts trials until the first success under one common convention.
+F|What is the negative binomial useful for?|Modeling trials or failures before a fixed number of successes, with a stated counting convention and constant independent p.
+F|When do you use Poisson or exponential?|Poisson counts events in a fixed interval under the model. Exponential describes waiting time between events in a homogeneous Poisson process.
+F|What is the difference between a normal variable and its z score?|A normal variable has units, mean μ and standard deviation σ. Z=(X−μ)/σ is standardized with mean 0 and variance 1.
+F|When does the t distribution appear?|In inference for a normal-population mean when σ is unknown and the sample standard deviation estimates it, with degrees of freedom from the design.
+F|When do the chi-square and F distributions appear in this syllabus?|Chi-square for one normal-population variance, and F for a ratio of two independent normal-population variances.
+E|Three independent activities each succeed with p=0.2. Find exactly one success.|Choose which trial succeeds: 3×0.2×0.8²=0.384.
+E|If a Poisson count has mean 2, find the probability of at least one event.|1−P(0)=1−e⁻²≈0.8647.
+E|Exponential waiting mean is 4 minutes. What is P(T>8)?|Scale β=4, rate λ=0.25. Survival at 8 is e^(−8/4)=e⁻²≈0.1353.
+E|A normal value has μ=50 and σ=10. What is the standard score for 65?|z=(65−50)/10=1.5. It is 1.5 standard deviations above the mean.
+@04 sampling-estimation | FUC module 5 · Sampling and estimation | 16389
+F|What are a population, sample, parameter and statistic?|Population is the target group, sample the observations, parameter a population quantity, and statistic a quantity calculated from the sample.
+F|What is a sampling distribution?|The probability distribution of a statistic over repeated samples from the specified process.
+F|What is a standard error?|The standard deviation of an estimator across samples; for a mean with independent equal-variance data it is σ/√n, often estimated by s/√n.
+F|What does the central limit theorem say about a sample mean?|Under suitable conditions, a standardized sample mean approaches a standard normal distribution as sample size grows.
+F|What are method of moments and maximum likelihood?|Moment matching equates sample moments to model moments. Maximum likelihood selects parameter values under which the observed sample has the greatest likelihood.
+E|For n=25 and sample SD 10, estimate the standard error of the mean.|10/√25=2.
+E|In ten independent Bernoulli observations, seven successes occur. Find the maximum likelihood estimate of p.|p̂=7/10=0.7. Maximizing p⁷(1−p)³ yields the sample proportion.
+E|For an exponential model with mean β, the observations average 5. Find the first-moment estimate of β and rate λ.|β̂=5 because the model mean is β. λ̂=1/5=0.2 per unit.
+@05 tests-and-intervals | FUC module 6 and Moodle Week 11 · Parametric inference | 36149
+F|What does a 95% confidence procedure promise?|Over repeated samples under its assumptions, about 95% of intervals computed by the procedure cover the fixed true parameter.
+F|What are H₀, H₁ and a p-value?|H₀ is the null claim; H₁ specifies its alternative. The p-value is the null-model probability of results at least as extreme according to the test.
+F|What are Type I and Type II errors?|Type I rejects a true null. Type II fails to reject a false null. Power is 1−P(Type II) against a specified alternative.
+F|When is a paired t test appropriate?|When observations are linked, such as before and after for the same people. Apply a one-sample t test to within-pair differences.
+F|When do you use Welch's t test?|For a mean difference between independent groups when using separate variance estimates rather than assuming equal variances.
+F|How do you choose a one- or two-sided alternative?|Use the research question and pre-specified direction before inspecting results. A question asking whether a value differs calls for both tails.
+F|What assumptions should you check before a classical variance test?|Independent observations and approximately normal populations. F and chi-square variance tests can be sensitive to departures from normality.
+E|n=25, mean=52, s=10, test H₀: μ=50. Compute t and degrees of freedom.|t=(52−50)/(10/√25)=1. df=24. For a two-sided 5% test, do not reject because the absolute t statistic of 1 is below about 2.064.
+E|For that sample, compute the 95% t interval using t*=2.064.|52±2.064×2 = [47.872,56.128]. The interval contains 50.
+E|The same 15 users are measured before and after a change. What data and test statistic do you work with?|Compute 15 after-minus-before differences. Use t=mean difference/(SD of differences/√15), df=14, if assumptions are reasonable.
+E|Of 100 independent observations, 60 are successes. Test H₀:p=0.50 with a two-sided z approximation.|SE under H₀ = √(0.5×0.5/100)=0.05; z=2. p≈0.0455. Reject at 5% under the model.
+E|Normal sample has n=11 and s²=36. For H₀: σ²=25, compute the variance test statistic.|χ²=(n−1)s²/σ₀²=10×36/25=14.4, df=10. Use tails dictated by the alternative.
+E|Samples from two independent normal populations have s₁²=18, s₂²=9, n₁=12 and n₂=10. Give F and df.|F=18/9=2, with numerator df 11 and denominator df 9. Use the specified tail(s) and keep the sample order consistent.
+E|An independent-groups test reports p=0.018, α=0.05. Write a careful conclusion.|Reject H₀ at 5%. The sample supplies evidence of a difference in the tested population quantity under the model. Report direction, size and interval where available.
+@06 ranks-and-software | FUC modules 7–8 and Moodle Week 12 · Nonparametric tests and software | 37060
+F|What do the sign test and Wilcoxon signed-rank test compare?|They analyze paired differences or deviations from a hypothesized center. Sign uses direction; signed-rank also uses ranks of absolute magnitudes and has a symmetry assumption for the location interpretation.
+F|What is the Mann–Whitney test used for?|Comparing distributions of two independent groups by ranks. A simple median/location conclusion needs further shape assumptions.
+F|What does a Q–Q plot help assess?|How sample quantiles compare with a reference distribution. Systematic curves or tail deviations can flag departures from the model.
+F|Where do you look in statistical software output for a two-sided test result?|Find the reported statistic, degrees of freedom if relevant, and the two-sided p-value. Also check the data grouping, estimates and confidence interval.
+E|Before and after scores are clearly skewed, with paired measurements. Which robust alternative uses only whether each pair improved?|The sign test; wins/losses are counts, and zero differences are handled under the stated convention, commonly omitted.
+E|For signed differences −1, +3, −2 and +4 with no ties, find the positive and negative signed-rank sums.|Absolute ranks are 1,3,2,4. Positive sum 3+4=7. Negative sum 1+2=3.
+E|Two independent groups are scored on a 1–5 ordinal scale. Choose a rank test and mention one output consideration.|Mann–Whitney U. Ties are likely; use a tie-aware implementation and limit the interpretation unless distributional shapes justify a location claim.
+E|Your SPSS test is significant but the data import treated blank values as zero. What do you do?|Check missing-value definitions, re-import or recode accurately, rerun the analysis and report any change in sample size and conclusion.

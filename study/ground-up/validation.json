@@ -1,0 +1,202 @@
+{
+  "total": 293,
+  "courses": {
+    "INF13207L": {
+      "course": "Web Technologies",
+      "tracks": {
+        "F": 42,
+        "E": 24
+      },
+      "topics": {
+        "01 web-basics": {
+          "F": 6,
+          "E": 2
+        },
+        "02 css-layout": {
+          "F": 5,
+          "E": 3
+        },
+        "03 forms": {
+          "F": 3,
+          "E": 2
+        },
+        "04 javascript": {
+          "F": 6,
+          "E": 4
+        },
+        "05 network-storage-viz": {
+          "F": 5,
+          "E": 3
+        },
+        "06 server-mvc": {
+          "F": 4,
+          "E": 3
+        },
+        "07 persistence": {
+          "F": 4,
+          "E": 2
+        },
+        "08 state-access": {
+          "F": 4,
+          "E": 2
+        },
+        "09 defensive-web": {
+          "F": 3,
+          "E": 2
+        },
+        "10 full-stack": {
+          "F": 2,
+          "E": 1
+        }
+      }
+    },
+    "INF13204L": {
+      "course": "Software Methods",
+      "tracks": {
+        "F": 34,
+        "E": 16
+      },
+      "topics": {
+        "01 systems-process": {
+          "F": 4,
+          "E": 2
+        },
+        "02 requirements": {
+          "F": 5,
+          "E": 3
+        },
+        "03 use-cases": {
+          "F": 6,
+          "E": 2
+        },
+        "04 class-diagrams": {
+          "F": 4,
+          "E": 2
+        },
+        "05 dynamic-uml": {
+          "F": 4,
+          "E": 2
+        },
+        "06 agile-config": {
+          "F": 5,
+          "E": 2
+        },
+        "07 testing": {
+          "F": 6,
+          "E": 3
+        }
+      }
+    },
+    "MAT02354L": {
+      "course": "Statistics",
+      "tracks": {
+        "F": 35,
+        "E": 25
+      },
+      "topics": {
+        "01 numeracy": {
+          "F": 6,
+          "E": 3
+        },
+        "02 variables": {
+          "F": 7,
+          "E": 4
+        },
+        "03 distributions": {
+          "F": 6,
+          "E": 4
+        },
+        "04 sampling-estimation": {
+          "F": 5,
+          "E": 3
+        },
+        "05 tests-and-intervals": {
+          "F": 7,
+          "E": 7
+        },
+        "06 ranks-and-software": {
+          "F": 4,
+          "E": 4
+        }
+      }
+    },
+    "INF14387L": {
+      "course": "Data Transformation",
+      "tracks": {
+        "F": 35,
+        "E": 20
+      },
+      "topics": {
+        "01 python": {
+          "F": 6,
+          "E": 3
+        },
+        "02 acquire-quality": {
+          "F": 6,
+          "E": 3
+        },
+        "03 join-transform": {
+          "F": 5,
+          "E": 5
+        },
+        "04 nlp": {
+          "F": 8,
+          "E": 3
+        },
+        "05 llms-ontologies": {
+          "F": 7,
+          "E": 4
+        },
+        "06 communicate": {
+          "F": 3,
+          "E": 2
+        }
+      }
+    },
+    "INF13186L": {
+      "course": "HCI",
+      "tracks": {
+        "F": 39,
+        "E": 23
+      },
+      "topics": {
+        "01 people-interface": {
+          "F": 5,
+          "E": 2
+        },
+        "02 research": {
+          "F": 5,
+          "E": 3
+        },
+        "03 prototypes-evaluation": {
+          "F": 6,
+          "E": 3
+        },
+        "04 metrics": {
+          "F": 6,
+          "E": 4
+        },
+        "05 design-application": {
+          "F": 3,
+          "E": 3
+        },
+        "06 models": {
+          "F": 6,
+          "E": 3
+        },
+        "07 methods": {
+          "F": 5,
+          "E": 3
+        },
+        "08 scenarios": {
+          "F": 3,
+          "E": 2
+        }
+      }
+    }
+  },
+  "hashes": {
+    "Evora-Ground-Up.apkg": "5c84d89a899db050d676873048a75b5d2f111906b0f5d175276ef1c3a6713022",
+    "Evora-Ground-Up.tsv": "87d2509ccd372c44f139ad08b229d05844e94a9dcfc275a230ba11a5e9660357"
+  }
+}

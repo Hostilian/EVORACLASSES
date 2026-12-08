@@ -1,0 +1,70 @@
+@01 people-interface | Course introduction and lecture materials | 966
+F|What is HCI?|Human–computer interaction studies how people use technology and how to design and evaluate systems around those interactions.
+F|What is usability?|How effectively, efficiently and satisfactorily specified users achieve specified goals in a specified context.
+F|What is accessibility?|Designing so people with different abilities and assistive technologies can perceive, understand and operate an interface.
+F|What is a conceptual model in interface design?|A coherent explanation of how users can expect the system to work, derived from how controls, states and responses are presented.
+F|What is feedback in a user interface?|A response that shows what happened after an action or what state the system is in.
+E|A route planner clears all selected stops when the user taps Reset. Propose feedback and recovery.|Show that the route was cleared, offer an immediate Undo and return focus to a sensible location. Make the control label explicit.
+E|Only a green marker tells users a water point is verified. What improvement is necessary?|Add a textual status and a distinguishable symbol so color is supplementary, then check contrast and keyboard or screen-reader access.
+@02 research | Phase 1 and course materials · Personas and task analysis | 966
+F|What is user-centered design?|Research users and their context, design around their goals, evaluate with them and improve iteratively.
+F|What is a research-based persona?|A concise representation of a user pattern supported by research, with relevant goals, behaviors and constraints.
+F|What is a journey map?|A sequence of stages in a person's experience, capturing actions, touchpoints and friction across their task.
+F|What is hierarchical task analysis?|Breaking a user goal into subgoals and operations and documenting the plan that orders them.
+F|What is the role of a neutral interview question?|It invites participants to describe their experience without steering them toward the researcher's assumed answer.
+E|Rewrite “Wouldn’t a water-map button be helpful?” as a neutral research question.|“Tell me about the last time you tried to find a place to refill water. What did you do, and what made it easier or harder?”
+E|Make a small task hierarchy for finding a refill stop on a walking route.|Goal find a refill stop. Find route area, inspect possible stops, verify suitability, add the chosen stop. State when to inspect another stop or report no suitable result.
+E|Two interviewees needed an accessible route. Can you claim all students need one?|No. Report the observed sample precisely, explain why accessibility still matters, and validate implications with broader evidence.
+@03 prototypes-evaluation | Phase 2 and course materials · Prototyping and heuristic evaluation | 30458
+F|What does prototype fidelity describe?|How closely appearance, behavior or data resemble the intended product. A prototype can be high fidelity for one dimension and low for another.
+F|What is a wireframe?|A layout sketch focusing on content hierarchy and controls, often with limited visual detail.
+F|What is heuristic evaluation?|Reviewers inspect an interface against usability principles and record concrete issues with severity and suggested corrections.
+F|What is think-aloud testing?|Participants describe what they notice, expect or find confusing while trying to complete tasks.
+F|What is visibility of system status?|Keeping users informed through recognizable feedback about progress, action results and current state.
+F|What does recognition rather than recall mean?|Show meaningful choices and context so users can recognize what they need without remembering hidden instructions.
+E|Give a one-sentence heuristic issue with evidence and fix.|“After adding a stop, the map gives no confirmation, leaving participants unsure whether it was added. Show an accessible confirmation and update the route count.”
+E|A tester gets lost. How should the facilitator prompt during a think-aloud task?|Use a neutral prompt such as “What are you looking for right now?” Record any help explicitly if assistance is required.
+E|When should you use a paper prototype versus a functional prototype?|Use paper for comparing rough layouts and task flow cheaply. Use a functional prototype for real interaction behavior, timing and measurable retries.
+@04 metrics | Phase 3 PDF · Pilot, functional prototype and final evaluation | 37341
+F|What does a pilot usability session check?|Whether task wording, timing, controls, logging and facilitation work before the main evaluation.
+F|What does task completion rate measure?|Successful valid attempts divided by all valid attempts, multiplied by 100. Define success and treatment of assistance before testing.
+F|How do you score SUS?|For odd items subtract 1 from the response; for even items subtract the response from 5. Sum ten adjusted values and multiply by 2.5.
+F|What is the difference between a SUS score and a percentage of tasks completed?|SUS is a 0–100 questionnaire score for perceived usability. Completion rate counts successful task attempts.
+F|Why collect both quantitative results and participant comments?|Metrics show magnitude and frequency. Observations and comments help identify what caused friction and what to change.
+F|Why keep evaluation tasks on a fixed prototype version?|It makes results comparable and ties issues or successes to the behavior participants actually saw.
+E|Nineteen of 20 valid task attempts succeeded. Did the 95% target pass?|Yes. 19÷20×100=95%. Report the denominator and assistance rules so it is interpretable.
+E|All ten SUS answers are 3. Calculate the score.|Each adjusted answer is 2. Total 20×2.5=50.
+E|Three students try a draft and identify an unclear filter. What belongs in the report?|Describe the pilot, anonymized evidence, the label change and the version that goes into final testing. Keep pilot and final results separately summarized.
+E|A map lookup requires five interactions and the brief wants at most three. How would you evaluate it?|Define the task starting state and which actions count. Log each participant's actions, report share within three and explain where the extra actions occurred.
+@05 design-application | Course lecture materials · Design, prototyping and interaction quality | 966
+F|What is an affordance and what is a signifier?|An affordance is a possible action. A signifier communicates where or how that action can be performed.
+F|What does error prevention mean in UI design?|Designing controls and constraints so likely mistakes are harder to make, such as preventing an invalid date order before saving.
+F|What do Fitts’s and Hick’s laws help explain in suitable HCI problems?|Fitts’s law describes pointing difficulty as distance grows or targets shrink. Hick’s law relates decision time to the number and uncertainty of choices in its model.
+E|A mobile menu places a tiny close target in the far corner. Apply one HCI principle.|Increase target size or make it easier to reach. Fitts's law predicts that small distant targets take longer to acquire.
+E|Two nearby buttons trigger different actions but look identical. How would you reduce errors?|Give each a distinct action label and hierarchy. Add spacing and appropriate state or confirmation for a consequential action.
+E|An evaluation reports that 4 of 5 participants succeeded but claims a perfect result after removing one failure. What should the report say?|Report 4/5 = 80% unless a pre-specified exclusion applies and is justified. Retain the failure's observations and describe its implications.
+@06 models | HCI Aula 2 · Norman, Abowd–Beale and iterative design | 24720
+F|What are the seven stages in Norman's action cycle?|Form a goal, form an intention, specify actions, execute, perceive the state, interpret it, and evaluate the result against the goal.
+F|What is the gulf of execution?|The gap between what a person wants to do and the actions the interface makes available or understandable.
+F|What is the gulf of evaluation?|The gap between the system state and how easily the person can perceive, interpret and assess it.
+F|What are the four components in the Abowd–Beale interaction framework?|User, input, system and output. Their four linked translations are articulation, performance, presentation and observation.
+F|How do a slip and a mistake differ in Norman's account?|A slip is an unintended execution of a suitable goal or plan. A mistake starts from an inappropriate goal or plan.
+F|What is the difference between usability goals and experience goals?|Usability goals concern work such as learning, speed or errors. Experience goals describe what the interaction feels like, for example reassuring or enjoyable.
+E|A student knows they want to add a stop but cannot identify which control does it. Identify the gulf and a fix.|Execution gulf. Add a visible control labeled “Add stop” near the relevant place and test recognition with new users.
+E|An upload finishes but there is no visible status. Identify the gulf and one mitigation.|Evaluation gulf. Display a meaningful completion state and accessible announcement with a next action when relevant.
+E|The user wants to save a route but taps Delete because the buttons look too similar. Classify the error and improve the UI.|A slip during action selection or execution. Use unambiguous labels and visual separation, and offer Undo or confirmation for deletion.
+@07 methods | HCI Aula 3–4 · Users, tasks and data collection | 27915
+F|What is triangulation in user research?|Comparing evidence from multiple sources or methods to assess whether a finding holds and how the evidence differs.
+F|What is the difference between structured and semi-structured interviews?|Structured interviews follow a fixed script. Semi-structured interviews follow a guide while allowing relevant follow-up questions.
+F|How do direct observation and interaction logs differ?|Observation records behavior and situational context. Logs record instrumented events and timing but can miss intentions and events outside the interface.
+F|What is a Likert-type item?|A statement with ordered response options such as strongly disagree through strongly agree.
+F|What is a semantic differential scale?|A rating scale between opposite descriptors, such as difficult and easy, used to measure a perceived quality.
+E|“How easy and enjoyable was the route tool?” Improve this survey item.|Separate ease and enjoyment into two questions with their own response scales. The current question is double-barreled.
+E|Choose two methods for understanding why students abandon a route.|Use event logs to locate common abandonment steps and observation or neutral interviews to investigate intent and barriers.
+E|A field session and a lab session yield different findings. Give one plausible reason and follow-up.|Mobility, distractions or phone/network conditions may differ. Compare the contexts, retain both findings, and design a focused follow-up under relevant conditions.
+@08 scenarios | HCI Aula 5 · Scenarios and measurable usability criteria | 29974
+F|What does a usage scenario describe?|A person, motivation, activities and context in a recognizable real-world situation.
+F|What does a task scenario describe?|A goal to achieve and relevant constraints for the exercise, leaving room for the participant to choose the interaction path.
+F|How do effectiveness, efficiency and satisfaction differ?|Effectiveness concerns successful outcomes. Efficiency concerns resources such as time or effort. Satisfaction concerns users' experience of the interaction.
+E|Rewrite “the app should be easy to use” into one measurable criterion.|Example: at least 19 of 20 valid independent attempts locate a named acceptable refill point from the same home screen within the agreed task rules.
+E|Two designs have the same completion rate. One is faster but has worse SUS. What should you report?|Report the measured speed and experience separately, including sample and distributions, then explain the trade-off in relation to the user goals.

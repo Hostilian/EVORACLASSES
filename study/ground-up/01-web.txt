@@ -1,0 +1,76 @@
+@01 web-basics | Lectures 01–02 · Web and HTML | 16954
+F|What is a web browser?|An application that sends requests and renders responses as pages. Chrome and Firefox are examples.
+F|What is a server in a web application?|A program that receives requests, applies rules or reads data, and returns a response.
+F|What are the host and path in https://example.org/courses/web?|Host example.org. Path /courses/web. The path identifies a resource within that host.
+F|How do HTML, CSS and JavaScript divide the work?|HTML describes structure, CSS controls its appearance, and JavaScript responds to actions and changes behavior.
+F|What is an HTML element?|A unit in the page structure, usually an opening tag, content and a closing tag. An image is a void element and has no closing tag.
+F|How do you link two files in the same folder?|Use the target filename as a relative URL. A link from index.html to contact.html uses href="contact.html".
+E|A page at /course/web/index.html needs /course/logo.png. Write the relative URL.|../logo.png. The two dots go up from /course/web/ to /course/.
+E|A heading looks right but is a styled div. How would you make it a document heading?|Use the appropriate h1–h6 element and apply styling with CSS. Semantic headings expose the structure to assistive technology.
+@02 css-layout | Lectures 03–04 · Selectors, layout and responsive design | 14285
+F|What are the three parts of a CSS declaration rule?|A selector finds elements. A property names the visual setting. A value says what to set, as in p { color: blue }.
+F|What are padding, border and margin?|Padding is inside the border, the border surrounds the padded box, and margin creates space outside the border.
+F|What is the difference between Flexbox and Grid?|Flexbox lays items out along a main axis. Grid explicitly manages rows and columns together.
+F|What is a media query?|A condition applying CSS when a device or viewport property matches, such as a minimum viewport width.
+F|Why can a fixed-width image break a phone layout?|If the image's rendered width exceeds the available width, the page can overflow horizontally. max-width: 100% and height: auto often prevent this.
+E|A content-box has width 200px, 12px left/right padding, and 2px borders. What is its border-box width?|228px. Add 200 + 12 + 12 + 2 + 2.
+E|You want a menu to stay at the top after reaching it as the user scrolls. What two declarations do you start with?|position: sticky; top: 0. Check the scrolling ancestor and give the menu room to stick inside its container.
+E|A min-width: 700px query provides two columns. What happens at 699px and 700px?|At 699px that query does not apply. At 700px it applies, subject to the cascade.
+@03 forms | Lecture 05 · Forms | 25341
+F|What do name and id do on a form input?|name supplies the submitted field key. id identifies an element in the document and can connect a label via for.
+F|What does form method choose?|The HTTP method used to submit. GET normally encodes fields in the URL query. POST sends form data in the request body.
+F|Why validate on the server if the input uses required?|Client validation improves feedback. Server validation still checks every incoming request, including requests made outside the form.
+E|A textbox has id="email" but no name. Why is its value missing from a form submission?|The browser sends successful named controls. Add name="email" and associate a visible label with the same id.
+E|A form initiates a reservation. Pick the method and describe one failed input case.|Use POST for a state change. Reject an end time before the start time on the server and show a useful error.
+@04 javascript | Lectures 06–07 · JavaScript and asynchronous communication | 14289
+F|What does const prevent in JavaScript?|Reassignment of the binding. Fields of an object bound with const can still change unless additional restrictions are applied.
+F|What is an array and what index identifies its first item?|An ordered collection. Its first item has index 0.
+F|What is the DOM?|The browser's object representation of a document. JavaScript uses it to read or change elements and handle events.
+F|What is an event listener?|A function registered to run on an event such as click, input or submit.
+F|What does a Promise represent?|An operation with a future fulfillment value or rejection. async functions return Promises, and await waits within the async flow.
+F|What is JSON used for?|Exchanging structured data. JSON.parse converts JSON text to a value and JSON.stringify serializes compatible values.
+E|Predict [2, 4, 6].map(x => x / 2).filter(x => x > 1).|map produces [1, 2, 3]. filter keeps values greater than 1. Result [2, 3].
+E|Write JavaScript to display a user-provided name in a result element as plain text.|const result = document.querySelector('#result'); result.textContent = name; Use textContent so the name is rendered as text.
+E|A fetch call returns HTTP 404. Will await fetch(...) necessarily throw? What should you check?|An HTTP error can still fulfill with a Response. Check response.ok or response.status and handle server errors before consuming the body.
+E|Why might querySelector('#send') return null even when the button exists in the source HTML?|The script may run before the button is parsed, or the selector may be wrong. Check the id and move script execution after parsing, for example with defer for an external script.
+@05 network-storage-viz | Lectures 07–09 · Async, client storage, CORS and visualisation | 14290
+F|What is the origin of a URL?|Its scheme, host and port. Paths do not change the origin.
+F|What does CORS control?|Whether a browser allows JavaScript from one origin to read cross-origin responses under rules expressed through response headers.
+F|What is localStorage?|A browser-provided origin-scoped key/value store for strings. Its contents normally persist after closing the tab.
+F|When would IndexedDB be a better fit than localStorage?|For asynchronous storage and retrieval of larger structured datasets, including objects keyed or indexed by selected fields.
+F|Which chart emphasizes a trend over ordered dates?|A line chart. Put time on the horizontal axis and label the measured quantity and units.
+E|A frontend at https://study.example calls https://api.example. Are these same-origin? Where is CORS configured?|No. The hosts differ. The API server must return the appropriate CORS response according to the allowed origins and request.
+E|Store and restore a list of IDs with localStorage, with a default when the key is absent.|localStorage.setItem('ids', JSON.stringify(ids)); const restored = JSON.parse(localStorage.getItem('ids') ?? '[]'); Guard invalid or stale saved content in a real app.
+E|Which chart would you choose for comparing counts across five unordered categories and why?|A bar chart with a common baseline, because length makes each discrete category easy to compare.
+@06 server-mvc | Lectures 10–11.2 · Server applications, Java and Spring MVC | 14294
+F|What is a route in a server application?|A rule connecting an HTTP method and URL pattern to code that handles the request.
+F|What does MVC stand for?|Model–View–Controller. The model represents data and rules, the view presents output, and the controller coordinates a request.
+F|What are controller, service and repository responsibilities in a typical Spring app?|The controller translates HTTP requests and responses, the service applies business rules, and the repository accesses stored data.
+F|How does a REST controller commonly return data in Spring?|A method in @RestController can return an object that Spring serializes, typically as JSON when configured for it.
+E|For GET /rooms/42, show where parsing the path, deciding access and reading storage belong.|Controller binds id 42 and maps the response. Service checks permission and coordinates the lookup. Repository reads room 42 from storage.
+E|What response would you choose for a successful create and for a resource that is absent?|201 Created for a new resource, commonly with its Location. 404 Not Found for an absent resource.
+E|A request may express id as either part of the path or a filter. Give one URL example for each.|Path variable /rooms/42 identifies one room. Query parameter /rooms?capacity=42 filters by capacity.
+@07 persistence | Lecture 12 · JDBC, JPA and Spring Data | 14297
+F|What does JDBC provide?|A Java API for connecting to relational databases, executing statements and reading results.
+F|What is JPA?|A Java specification for mapping objects to relational data and managing persisted entities. A provider implements it.
+F|What is Spring Data JPA useful for?|Repository abstractions for common persistence actions and queries, on top of JPA.
+F|What is a transaction?|A group of operations that commit together or roll back together.
+E|Two writes must happen together when booking the last item. What should the service do?|Run availability checks and the writes inside an appropriate transaction with concurrency control or a database invariant. A UI check alone does not prevent concurrent overbooking.
+E|If one customer owns zero or many bookings and every booking owns one customer reference, where is the foreign key?|On the Booking relation, referencing Customer's key.
+@08 state-access | Lectures 13–14 · Cookies, sessions, authentication, SSO and MFA | 14298
+F|How do cookies and server sessions work together?|The browser sends a session identifier in an eligible cookie. The server uses it to retrieve session state.
+F|What is the difference between authentication and authorization?|Authentication establishes who is acting. Authorization checks whether that actor may perform a particular action.
+F|What are SSO and MFA?|Single sign-on reuses a sign-in across services. Multi-factor authentication uses different factor types, such as something known and something possessed.
+F|What does an HttpOnly cookie change?|It prevents JavaScript from reading the cookie through document.cookie. The browser still sends eligible cookies with requests.
+E|A signed-in student opens a professor-only action. Which check should fail and what status fits?|Authorization should fail. A 403 Forbidden generally fits a signed-in user denied access.
+E|A server receives the same browser session cookie twice. Why might the second request still be signed out?|The server-side session may have expired, been revoked or cleared. Receiving an identifier does not prove a valid session exists.
+@09 defensive-web | Lecture 15 · Security | 14300
+F|What is output encoding for user-supplied content?|Representing special characters as data in the appropriate output context so browsers interpret the content as text where intended.
+F|Why use database parameters for inputs?|Parameters keep values separate from the query structure and avoid building database commands from user-provided strings.
+F|What is a CSRF defense for a cookie-authenticated state-changing form?|Validate a server-generated CSRF token and use appropriate cookie settings. The server checks authorization independently.
+E|In a defensive code review, a profile field is assigned to innerHTML. What change fits a field that accepts plain text?|Use textContent. For a feature explicitly allowing rich markup, use a well-maintained sanitizer and an appropriate rendering policy.
+E|A server reads a booking id from an authenticated user. What extra access check is required?|Verify that this user may read or modify that specific booking. A valid session is only the authentication step.
+@10 full-stack | Lecture 16 · Full-stack and Vaadin | 14301
+F|What does full-stack mean?|Working across the user interface, server behavior and data storage of an application.
+F|What is Vaadin Flow in a Java web stack?|A server-side Java framework for building web UIs from components and event handlers that interact with the browser.
+E|Sketch the path of a Vaadin button that saves a room.|A UI component triggers a server-side listener, which calls a service to validate the request and a repository to persist it. The view then reports success or displays feedback.

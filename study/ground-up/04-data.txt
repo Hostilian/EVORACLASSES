@@ -1,0 +1,61 @@
+@01 python | Practical 0 and Moodle Data Types · Python and data basics | 965
+F|What is a variable in Python?|A name bound to a value. For example, count = 3 binds count to the integer 3.
+F|What is the difference among a list, dictionary and set?|A list is ordered, a dictionary maps keys to values, and a set stores unique elements.
+F|What is a dataframe?|A labeled table with rows and columns. In pandas, columns can have different data types.
+F|What does one row represent in a dataset?|One observation at the dataset’s chosen grain, such as a municipality-year or a single listing.
+F|What is the difference between nominal and ordinal categories?|Nominal categories have no intrinsic order. Ordinal categories have an order without necessarily equal distances.
+F|What are interval and ratio scales?|Both have meaningful equal differences. Ratio scales also have a meaningful zero, allowing meaningful ratio comparisons.
+E|Classify municipality, satisfaction from 1 to 5, Celsius temperature and floor area.|Nominal, ordinal, interval, and ratio respectively.
+E|Predict len(set(['Évora', 'Évora', 'Beja'])).|2. The set retains the two distinct municipality names.
+E|Read a CSV then show column types, missing counts and first rows in pandas.|Use df = pd.read_csv(path), then df.dtypes, df.isna().sum(), and df.head(). Read identifiers with explicit string types.
+@02 acquire-quality | Moodle · Acquisition, missing values and outliers | 965
+F|What is data provenance?|Documentation of where data came from and how it changed, including source, date, transformations and important limitations.
+F|Why should identifiers such as municipal codes be stored as text?|Their identity depends on exact characters, including leading zeros. Arithmetic on these codes is meaningless.
+F|What does missingness mean in a table?|The value is unknown, unrecorded, suppressed or otherwise absent. Record the meaning and preserve it when appropriate.
+F|What is an outlier?|An observation unusual relative to a reference distribution or task. It may be valid, erroneous or measured under a different condition.
+F|What are the IQR fences?|Q1 − 1.5×IQR and Q3 + 1.5×IQR, with IQR=Q3−Q1. They flag candidates for review.
+F|What is a reproducible transformation?|A documented operation that yields equivalent outputs with the same input data, code and environment.
+E|A CSV mixes blank income with actual zero income. How should the pipeline represent it?|Preserve zero as observed. Convert blanks to a missing value and document its meaning. Report counts for both.
+E|Q1=10 and Q3=18. Does 34 cross the upper IQR fence?|IQR=8, upper fence=18+12=30. 34 is flagged for review.
+E|A file contains “Évora”, “EVORA” and “Evora”. Before merging on names, what would you do?|Prefer verified stable codes. Audit accent and case variants against a documented mapping, since normalized names can collapse distinct entities.
+@03 join-transform | Week 4 integration brief and guided activities | 35762
+F|What is a composite key?|A set of columns that identifies an observation together, such as municipality code and year.
+F|What is the difference between an inner and left join?|Inner retains keys found on both sides. Left retains all left records, leaving missing right values when there is no match.
+F|What does a full outer join help diagnose?|Keys appearing in both tables and keys present only on either side, which reveals differences in coverage.
+F|What does groupby followed by aggregation do?|It partitions rows by keys and computes a summary such as size, mean or count for each group.
+F|What makes a join many-to-many?|At least one matching key has repeated rows on both sides. A key with m left rows and n right rows yields m×n pairings.
+E|Two rows share one municipal-year key on each side. How many output rows does a regular matching merge produce for that key?|2×2=4. Inspect the grain and duplicate cause before aggregating or changing the key.
+E|Write a one-to-one left join with an auditable match indicator.|out = left.merge(right, on=['code', 'year'], how='left', validate='one_to_one', indicator=True). Summarize out['_merge'].
+E|A price panel covers 2021–2024 and rent only 2026. Can comparable keys be joined within those years? What should you report?|No overlapping year exists. Keep the rent series separate, report its coverage and unmatched counts, and avoid inventing historic rents.
+E|Your validation finds zero unmatched keys but 30 missing prices. Is that possible?|Yes. A key can match a row whose measured price is missing. Key matches and value availability require different checks.
+E|How do you safely choose annual data when quarterly values are rolling 12-month medians?|Check the indicator definition. If Q4 is the published window ending in December, select it deliberately and document why averaging overlapping medians would report a different statistic.
+@04 nlp | Moodle · NLP lectures and 7 December practice | 38252
+F|What is a token?|A unit a text pipeline works on. It can be a word, punctuation mark or part of a word depending on the tokenizer.
+F|What is a lemma?|The dictionary form associated with an inflected token, such as “casa” for “casas”.
+F|What is POS tagging?|Assigning grammatical categories such as noun, verb or adjective to tokens in context.
+F|What is named entity recognition?|Finding and classifying spans that denote entities, for example a place or person.
+F|What is a stopword and when should you keep one?|A common token sometimes filtered to simplify analysis. Keep a word such as “não” when it affects the meaning of the task.
+F|What is TF–IDF used for?|Weighting terms by local frequency and rarity across documents so widespread words receive less weight.
+F|What does an embedding represent?|A numeric vector representing an item such as a token or document, often for comparison using similarity.
+F|How does BERT represent word meaning in context?|Its encoder uses neighboring text via bidirectional attention, so a word's representation depends on the surrounding sentence.
+E|Which NLP output identifies Évora as a place, and which identifies “arrenda” as a verb?|Named entity recognition can label Évora as a place. POS tagging can classify “arrenda” as a verb.
+E|A general Portuguese NLP model misses “T2” and “95 m²”. Name a practical improvement.|Add explicit rules for typology and measurements, or train or validate domain-specific patterns. Test the rules on held-out examples with expected spans.
+E|“Não inclui garagem” loses “não” in preprocessing. What changed?|The remaining tokens can imply the opposite meaning. Preserve negation tokens and validate using examples where their meaning changes decisions.
+@05 llms-ontologies | Moodle · Language models, NLP and ontologies | 965
+F|What is a large language model used for in extraction?|Turning free text into candidate structured fields using a task prompt and schema. Validate its claims against the source text.
+F|Why ask for valid JSON and explicit null values?|A fixed JSON schema supports checking and downstream parsing. null makes unknown values explicit so numeric zero and missingness stay distinct.
+F|What is a hallucination in structured extraction?|A generated field whose claim lacks support in the input, such as an invented municipality or price.
+F|What is an ontology in a data system?|A formal description of domain concepts, relationships and constraints, used to give data shared meaning.
+F|What is a knowledge graph triple?|A statement in subject–predicate–object form, such as Listing17 — locatedIn — Évora.
+F|What is an instance compared with a class?|A class states a category, such as PropertyListing. An instance is a specific listing in that category.
+F|How can an ontology and a knowledge graph work together?|The ontology defines the vocabulary and rules, while the graph stores statements about real or example instances using that vocabulary.
+E|“Arrenda-se T2 em Évora, 95 m², 850 euros/mês.” Extract typology, municipality, area, price and period.|T2; Évora; 95 m²; 850 EUR; monthly. Keep the exact supporting phrases “T2”, “Évora”, “95 m²” and “850 euros/mês”.
+E|An extraction prompt returns garage=true for a listing that never mentions a garage. How should the output be stored?|Use null or an explicit unknown under the schema. Flag the unsupported claim and require evidence before any true/false assertion.
+E|Turn “listing A is in Évora and has 95 square meters” into two typed facts.|ListingA — locatedIn — Évora; ListingA — areaM2 — 95, storing 95 as a number with the unit given by the property definition.
+E|Design a small comparison of a rule-based extractor and an LLM.|Use the same labeled listings and target fields, then compare field accuracy, misses, unsupported claims and evidence quality on held-out cases.
+@06 communicate | Moodle · Data transformation applications and guided work | 965
+F|What is a feature?|An input characteristic used to describe observations or support analysis, such as floor area or population.
+F|What is data leakage in prediction?|Information available only later or from the target enters model training or evaluation, making reported performance too optimistic.
+F|Why retain the unit of measure in a chart or table?|It lets a reader interpret the numbers and avoid comparing unlike quantities such as total EUR and EUR per square meter.
+E|You want to forecast next year’s price changes. Choose a validation split.|Train on earlier periods and test on later periods. Fit transformations only on training data and prevent overlap from features derived from future observations.
+E|A plot shows income and housing prices rising together. What conclusion can the plot support?|A descriptive association over the displayed observations. Causal interpretation needs additional design, controls and evidence.
