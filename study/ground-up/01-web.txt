@@ -88,3 +88,11 @@ F|Where do Vaadin Flow view instances and standard click listeners run?|They run
 F|Why should a Vaadin click listener delegate business work to a service?|The listener handles user input and feedback. Validation, authorization and database work can be exercised independently through the service.
 E|Sketch a Vaadin action that saves a room name from a TextField.|Create a Button with a listener. In the listener read field.getValue(), call roomService.save(name), then show a success message. On a domain validation exception, keep the input and explain the error.
 E|A Vaadin user sees older search results after saving a room. Which rendering step can refresh those results?|After the service saves, refresh the bound data provider or assign freshly queried items to the Grid. Fetch the filtered list with the current filter and update the status.
+
+@00 start-here | Web and HTML · Start here | 16954 | ground_up_start
+F|What does it mean to open a local HTML file in a browser?|The browser reads a file from your device and renders its contents. Loading an HTTPS URL usually means requesting a resource from a server instead.
+F|What do HTTP status 200 and 404 describe?|200 signals a successful HTTP response. 404 signals that the requested resource could not be found at that address.
+F|How do you tell an HTML tag from an attribute using <a href="notes.html">Notes</a>?|a names the element. href is an attribute on the opening tag. Its value is notes.html, and the visible link text is Notes.
+F|What are a selector, property and value in p { color: blue; }?|p selects paragraphs, color is the property, and blue is the value assigned to it.
+E|A site has home.html and notes.html in the same folder. Write a link in home.html that displays Open notes.|Use <a href="notes.html">Open notes</a>. The relative URL is resolved from the current file's folder.
+E|A browser displays an HTML page, but its stylesheet request receives 404. What works and what should you inspect?|The browser can still render the HTML. Check the href in the stylesheet link, the current page URL, and the actual CSS file path and capitalization.

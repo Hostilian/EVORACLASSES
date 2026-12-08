@@ -97,3 +97,14 @@ F|Which endpoint of a normal-population variance interval uses the larger chi-sq
 E|A normal random sample has n=11 and s²=36. For a 95% variance interval use chi-square quantiles 3.247 and 20.483. Find the endpoints.|Use [360/20.483,360/3.247] ≈ [17.58,110.87] in squared measurement units.
 E|For df=24 the t quantiles at 0.95 and 0.975 are 1.711 and 2.064. Which rejects a two-sided test at 5%, and which a right-sided test at 5%?|Use 2.064 for the absolute t in the two-sided test because each tail receives 2.5%. Use 1.711 for the right-sided test because the upper tail receives 5%.
 E|Two unbiased estimators for the same parameter have variances 4 and 9 at the same sample size. Which is more efficient under variance comparison?|The estimator with variance 4. With both unbiased, lower variance also gives lower mean-squared error.
+
+@00 start-here | FUC · Arithmetic, data and probability from scratch | 16389 | ground_up_start
+F|How do you convert a fraction such as 3/8 into a percentage?|Divide the numerator by the denominator, then multiply by 100. 3/8=0.375=37.5%.
+F|How do you calculate the sample mean from 2, 4 and 9?|Add the values and divide by the number of values: (2+4+9)/3=5.
+F|How do you calculate the median of an even number of observations?|Sort the values, then average the middle two. In 2, 4, 8, 10 the median is (4+8)/2=6.
+F|What is a frequency in a data table?|The count of observations in a category or bin. Relative frequency equals that count divided by the total.
+F|What does sample variance divide the squared deviations from the sample mean by?|Divide by n−1 for the usual sample variance. The sample standard deviation is the square root of that variance.
+F|What is the complement of an event A?|All outcomes in the sample space outside A. P(Aᶜ)=1−P(A).
+E|A dataset contains 2, 4 and 6. Compute its sample mean, variance and standard deviation.|Mean=4. Squared deviations sum to 4+0+4=8. Sample variance=8/(3−1)=4 and sample SD=2.
+E|Of 40 students, 12 cycle; 9 of those 12 wear a helmet. What is the sample conditional proportion wearing a helmet among cyclists?|9/12=0.75. The conditioning group is the 12 cyclists.
+E|A success in one independent trial has probability 0.2. Find the probability of at least one success in three trials.|Take the complement of no successes: 1−0.8³=0.488.

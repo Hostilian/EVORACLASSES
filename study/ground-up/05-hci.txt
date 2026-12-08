@@ -93,3 +93,11 @@ F|How can recognition reduce memory demands in an interface?|Show relevant choic
 F|Why should interface cues appeal to more than one perceptual channel?|Users may miss a single cue because of ability, device, noise, glare or context. Pair color, sound or position with a visible and accessible text or structural cue.
 E|A booking form requires users to memorize an eight-character room ID from another screen. What redesign reduces cognitive load?|Offer search and selection with names, locations and IDs together, and keep the selected room visible throughout the booking task.
 E|A prototype only plays a sound when saving finishes. Redesign the feedback for a noisy room and for users who cannot hear the cue.|Show an accessible status message near the relevant action, keep sound optional, and confirm the saved state or offer recovery if saving fails.
+
+@00 start-here | Interaction and usability · Start here | 24720 | ground_up_start
+F|What is a user goal?|The outcome a person wants to achieve, such as finding a place to refill a bottle.
+F|What is a task in a usability study?|A concrete activity given to a participant, with a starting state and an observable criterion for completion.
+F|What do effectiveness and efficiency measure in a usability test?|Effectiveness concerns whether users achieve the goal accurately and completely. Efficiency concerns resources used, such as time or actions.
+F|What is a false affordance in an interface?|A cue that suggests an action the interface does not support, such as text styled like a button that cannot be pressed.
+E|Write an observable completion criterion for “find where to refill your bottle”.|Starting at the home view, the participant identifies the name and status of a point that meets the scenario's requirement without moderator help.
+E|Nine of 12 participants finish unaided, two finish after hints, and one fails. With all attempts valid, what is independent completion?|9/12=75%. Report assisted finishes separately, and include all 12 valid attempts in the denominator.

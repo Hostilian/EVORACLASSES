@@ -77,3 +77,11 @@ E|A listed price is ten times the median but source text confirms it is a large 
 F|What is an n-gram in text analysis?|A contiguous sequence of n units, often words or characters. A bigram is a sequence of two.
 E|For the tokens ["não","tem","garagem"], list the word bigrams and explain one benefit.|The bigrams are ["não tem","tem garagem"]. They preserve local context and can distinguish an absence statement from an affirmative one better than individual words alone.
 E|You have a gold set of 40 true property types. Your extractor returns 35 types, with 30 correct. Find precision and recall.|Precision is 30/35≈0.857. Recall is 30/40=0.75. Report the matching rule and separate unsupported outputs from omissions.
+
+@00 start-here | Python and tabular data · Start here | 965 | ground_up_start
+F|In Python, how do 3 and "3" differ?|3 is an integer; "3" is a string containing a digit. Convert text to a number when you need arithmetic.
+F|What does a CSV file store?|A text representation of rows and columns. A header can name the columns, and the delimiter and quoting rules determine how fields are read.
+F|What does it mean for a key to be unique?|Each key value or key combination appears in at most one row at the chosen grain.
+F|Why can a missing rent differ from a rent of zero?|Missing means the observation is unavailable. Zero is a reported numerical value and would affect totals or averages if used as a replacement.
+E|You add raw CSV values "10" and "20" using Python string concatenation. What happens, and how do you get the numerical sum?|The strings produce "1020". Convert each to an integer before adding, which gives 30.
+E|A panel stores one row per town per year. Town A appears in 2023 and 2024. What key should be unique, and what check catches an accidental copied row?|Use town ID plus year as the key. Test duplicates on both columns together; a repeated 2024 row is a duplicate.

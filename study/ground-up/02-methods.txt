@@ -71,3 +71,11 @@ F|How do development, release and user tests differ in purpose?|Development test
 E|A rule accepts capacities 1 through 50 inclusive. Write one JUnit 5 assertion for the lower valid value and one for the invalid value below it.|Use assertEquals(1, new Booking(1).capacity()) and assertThrows(IllegalArgumentException.class, () -> new Booking(0)). Place the assertions inside appropriately named @Test methods.
 E|A cancellation method returns false for a non-owner and may send a notification. Specify the Arrange, Act and Assert steps.|Arrange one booking, a different user, and a test notifier. Act by requesting cancellation with that user. Assert false, that the booking remains active, and that no cancellation notice was sent.
 E|The unit tests pass but the repository query cannot read records using the production schema. What test was missing?|An integration test against a realistic database schema. Seed a known record, exercise the repository method, and verify mapping, query outcomes and constraints.
+
+@00 start-here | Software engineering and requirements · Start here | 18854 | ground_up_start
+F|What is a requirement in a software project?|A statement of a needed capability or constraint. For example, a student can see the status of their own booking.
+F|What is an actor in a use case?|A role outside the system that interacts with it. An actor can be a person in a role or an external system.
+F|In a booking use case, name one precondition and one success postcondition.|A precondition is that the student is signed in before starting. A success postcondition is that the system stores the booking with a reference after completion.
+F|What does multiplicity 0..* mean on a UML association end?|For one instance at the opposite end, zero or more instances can be linked at this end.
+E|Rewrite “booking should be easy” as one observable user-interface requirement.|For example: a signed-in student starting on the home page can display their own upcoming bookings in two actions or fewer. State the starting screen and observable outcome.
+E|One room can have any number of reservations, and each reservation is for exactly one room. Put multiplicities on the UML association.|Put 1 beside Room and 0..* beside Reservation. Each number describes how many objects at that end can link to one object at the opposite end.

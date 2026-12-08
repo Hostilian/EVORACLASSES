@@ -1,11 +1,11 @@
 {
-  "total": 382,
+  "total": 415,
   "courses": {
     "INF13207L": {
       "course": "Web Technologies",
       "tracks": {
-        "F": 47,
-        "E": 30
+        "F": 51,
+        "E": 32
       },
       "topics": {
         "01 web-basics": {
@@ -59,14 +59,18 @@
         "13 vaadin": {
           "F": 2,
           "E": 2
+        },
+        "00 start-here": {
+          "F": 4,
+          "E": 2
         }
       }
     },
     "INF13204L": {
       "course": "Software Methods",
       "tracks": {
-        "F": 40,
-        "E": 23
+        "F": 44,
+        "E": 25
       },
       "topics": {
         "01 systems-process": {
@@ -108,14 +112,18 @@
         "10 test-validation": {
           "F": 2,
           "E": 3
+        },
+        "00 start-here": {
+          "F": 4,
+          "E": 2
         }
       }
     },
     "MAT02354L": {
       "course": "Statistics",
       "tracks": {
-        "F": 47,
-        "E": 42
+        "F": 53,
+        "E": 45
       },
       "topics": {
         "01 numeracy": {
@@ -157,14 +165,18 @@
         "10 shape-and-tails": {
           "F": 3,
           "E": 3
+        },
+        "00 start-here": {
+          "F": 6,
+          "E": 3
         }
       }
     },
     "INF14387L": {
       "course": "Data Transformation",
       "tracks": {
-        "F": 42,
-        "E": 28
+        "F": 46,
+        "E": 30
       },
       "topics": {
         "01 python": {
@@ -202,14 +214,18 @@
         "09 text-validation": {
           "F": 1,
           "E": 2
+        },
+        "00 start-here": {
+          "F": 4,
+          "E": 2
         }
       }
     },
     "INF13186L": {
       "course": "HCI",
       "tracks": {
-        "F": 50,
-        "E": 33
+        "F": 54,
+        "E": 35
       },
       "topics": {
         "01 people-interface": {
@@ -259,12 +275,16 @@
         "12 human-factors": {
           "F": 2,
           "E": 2
+        },
+        "00 start-here": {
+          "F": 4,
+          "E": 2
         }
       }
     }
   },
   "hashes": {
-    "Evora-Ground-Up.apkg": "da133bb82c10ee42c261bb1ac204b1ad6d83e22a0e3b062570bede37d27280f5",
-    "Evora-Ground-Up.tsv": "3fc89b185473293ca0d0531328314277bab83b9ca6986dc7752e61834d8720e8"
+    "Evora-Ground-Up.apkg": "5dd586b116bc55f0fd039c6455fbd35fc5522d1f6e78ebe04fa6e8fef1a6b0c1",
+    "Evora-Ground-Up.tsv": "fea08da400cfc849877927f580c0d07d0b73e7692eec174b13f864fda93c9dab"
   }
 }
