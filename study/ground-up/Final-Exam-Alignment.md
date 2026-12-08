@@ -1,6 +1,6 @@
 # Ground Up final-exam alignment audit
 
-Evidence checked on **2026-12-08**. Deck and diagnostics audited at [`f55a824`](https://github.com/Hostilian/EVORACLASSES/commit/f55a824a131875f44158dcc43a8c9ec246351be1).
+Evidence checked on **2026-12-08**. This report scores the current deck and the original timed diagnostics. The [original audit](https://github.com/Hostilian/EVORACLASSES/blob/cd791dc221323541277ab4dbf508123045402d31/study/ground-up/Final-Exam-Alignment.md) records the prerevision scores.
 
 The five courses have an established exam route and usable course material. The checked sources contain no January paper or question-by-question marking scheme. Statistics has the strongest task-style clues because its lecturer supplied illustrative questions from other units.
 
@@ -10,11 +10,11 @@ Alignment measures preparation across the audited topics. The evidence score bel
 
 | Rank | Source deck | F/E cards | Core domains | Concepts | Applied Anki | Alignment | Exam evidence /12 |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | [Web Technologies](01-web.txt) | 42/24 | 12 | 92% | 88% | **90%** | 4/12 |
-| 2 | [Data Transformation](04-data.txt) | 35/20 | 8 | 88% | 81% | **85%** | 4/12 |
-| 3 | [Human–Computer Interaction](05-hci.txt) | 39/23 | 9 | 78% | 78% | **78%** | 4/12 |
-| 4 | [Software Methods](02-methods.txt) | 34/16 | 10 | 80% | 70% | **76%** | 4/12 |
-| 5 | [Probability & Statistics](03-statistics.txt) | 35/25 | 11 | 82% | 64% | **75%** | 5/12 |
+| 1 | [Web Technologies](01-web.txt) | 47/30 | 12 | 100% | 96% | **98%** | 4/12 |
+| 2 | [Software Methods](02-methods.txt) | 40/23 | 10 | 100% | 95% | **98%** | 4/12 |
+| 3 | [Human–Computer Interaction](05-hci.txt) | 50/33 | 9 | 94% | 100% | **97%** | 4/12 |
+| 4 | [Probability & Statistics](03-statistics.txt) | 47/42 | 11 | 100% | 91% | **96%** | 5/12 |
+| 5 | [Data Transformation](04-data.txt) | 42/28 | 8 | 94% | 100% | **96%** | 4/12 |
 
 ## Timed diagnostics
 
@@ -34,7 +34,7 @@ Alignment measures preparation across the audited topics. The evidence score bel
 |---|---|
 | Five course decks above | Primary recall and applied card bank, ranked by the same rubric. |
 | [Final-Exam-Diagnostics.md](Final-Exam-Diagnostics.md) | Timed application, ranked separately by section. |
-| [Evora-Ground-Up.tsv](Evora-Ground-Up.tsv) | Import copy of all five sets. The audit checks its 293 questions, answers and track mappings against their sources. |
+| [Evora-Ground-Up.tsv](Evora-Ground-Up.tsv) | Import copy of all five sets. The audit checks its 382 questions, answers and track mappings against the card source files. |
 | [README.md](README.md), repository README and Anki import page | Navigation and study instructions. |
 | [build.py](build.py), [validation.json](validation.json) | Export and integrity checks. |
 
@@ -44,18 +44,18 @@ Alignment measures preparation across the audited topics. The evidence score bel
 - Give concepts, applied cards and diagnostic questions separate 0–2 ratings. **0** means absent, **1** means partial or a single narrow example, and **2** means representative coverage at the listed topic level. These are qualitative ratings made from the mapped items.
 - Alignment is **60% concepts + 40% applied Anki**. Diagnostics use their own 0–2 ratings. Catalog-only topics and project-only thresholds are excluded from the core denominator. The course sections show sensitivity when catalog-only topics are included.
 - Evidence uses six equally weighted facets. **2** means confirmed for the current route or sitting, **1** means partial or indirect evidence, and **0** means unverified. A course title, project brief or earlier test can support preparation without establishing a January question or its marks.
-- All 293 cards were mapped. The reproducible checks cover the contents and export mapping. They do not measure correctness of every answer or a correlation to exam scores. A direct validation requires a released comparable paper and rubric, and should score methods and marks separately.
+- Every card was mapped. The reproducible checks cover the contents and export mapping. They do not measure correctness of every answer or a correlation to exam scores. A direct validation requires a released comparable paper and rubric, and should score methods and marks separately.
 - The 604-card October bank was consulted for known overlap and gaps. Its coverage is outside the scoring denominator.
 
 ## Answer and card-design checks
 
-I spot-checked 43 existing answers across the five courses, including box sizing, UML relationships, probability and inference calculations, join cardinality and SUS scoring. These checks support the sampled answers only. Statistics card 47 opens with “For that sample”. Its interval is correct with the previous card's inputs, but the question needs the sample mean, standard deviation and sample size when used by itself.
+The original audit spot-checked 43 answers, including box sizing, UML relationships, probability and inference calculations, join cardinality and SUS scoring. This revision makes Statistics card 47 self-contained with the sample size, mean and standard deviation. It preserves that card's original Anki note identifier. Find the added cards with `tag:exam_alignment_2026_12`.
 
 [Exam gap drills](Exam-Gap-Drills.md) address the first five gaps using new scenarios.
 
 ## Web Technologies
 
-Alignment including catalog-only topics is **75%**.
+Alignment including catalog-only topics is **82%**.
 
 | January facet | Level | What is established | Source |
 |---|---:|---|---|
@@ -75,76 +75,20 @@ Card references are one-based positions in the source file, counting only card r
 | Forms, request methods and validation | 17-21 | 2 / 2 / 2 | Q1 | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
 | JavaScript, DOM and events | 22-29,31 | 2 / 2 / 0 | — | The mock covers async, with no independent DOM/array tracing question. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
 | Promises, fetch, JSON and CORS | 26-27,30,32-33,37 | 2 / 2 / 2 | Q2 | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
-| Client-side storage | 34-35,38 | 2 / 2 / 0 | — | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
-| Data visualisation | 36,39 | 1 / 1 / 0 | — | Two chart-choice cards. No chart-code or design drill. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
+| Client-side storage | 34-35,38,71-73 | 2 / 2 / 0 | — | Includes shape validation, missing data and bounded history. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) · [Web Lecture 08, client-side storage](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=14292) |
+| Data visualisation | 36,39,67-70 | 2 / 2 / 0 | — | Includes chart choice, baseline, missing periods and axis interpretation. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) · [Web Lecture 09, data visualisation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=14293) |
 | HTTP server, Java and Spring MVC | 40-46 | 2 / 2 / 2 | Q3 | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
 | Persistence, transactions, JDBC and JPA | 47-52 | 2 / 2 / 2 | Q3 | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
 | Cookies, sessions and access control | 53-58 | 2 / 2 / 2 | Q4 | [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
 | Defensive Web concepts | 29,56,59-63 | 2 / 1 / 2 | Q4 | The cards apply only a subset of the controls they explain. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
-| Full stack and Vaadin | 64-66 | 1 / 1 / 0 | — | Basic lifecycle sketch. No concrete component implementation. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) |
+| Full stack and Vaadin | 64-66,74-77 | 2 / 2 / 0 | — | Includes server-side events, service calls, validation feedback and display refresh. A longer runnable exercise remains useful. [Current Web lecture sequence 01–16, including F1 and F2 topic boundaries](https://www.moodle.uevora.pt/2627/course/section.php?id=7500) · [Web Lecture 16, full-stack and Vaadin](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=14301) |
 | Requirements, usability and interaction quality (catalog only) | 8,19 | 1 / 1 / 1 | Q1 | Adjacent to posted practical skills; catalog wording is broader. [University Web programme](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=9119&uc=INF13207L&v=plano-estudos) |
 | Deployment, WebContainers and progressive Web apps (catalog only) | — | 0 / 0 / 0 | — | Current final inclusion unverified. [University Web programme](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=9119&uc=INF13207L&v=plano-estudos) |
 | Quality-of-service metrics and tools (catalog only) | — | 0 / 0 / 0 | — | Current final inclusion unverified. [University Web programme](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=9119&uc=INF13207L&v=plano-estudos) |
 
-## Data Transformation
-
-Alignment including catalog-only topics is **71%**.
-
-| January facet | Level | What is established | Source |
-|---|---:|---|---|
-| Route | 2 | Final route is exam 50% and project 50% in the current assessment block. | [Current Data assessment block and exam schedule](https://www.moodle.uevora.pt/2627/course/section.php?id=8740) |
-| Sitting | 1 | 5 January at 14:00, room 135, in Moodle. Duration, delivery and permitted resources unverified. | [Current Data assessment block and exam schedule](https://www.moodle.uevora.pt/2627/course/section.php?id=8740) |
-| Topics | 1 | F1 notice lists four early areas. Later content is supported by course materials and practice sheets. | [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) · [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |
-| Questions | 0 | The F1 notice identifies topics but gives no January task or question format. | — |
-| Marking | 0 | Exam component weight exists; January question-level points are unverified. | — |
-| Paper | 0 | January question text unavailable in the sources checked. | — |
-
-Card references are one-based positions in the source file, counting only card rows. Q refers to the original timed diagnostic.
-
-| Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
-|---|---|---:|---|---|
-| Data types and measurement scales | 1-9 | 2 / 2 / 1 | Q1 | Cards give tabular examples. Add wider modalities from the F1 list. [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Data acquisition, sources and annotation | 9-11,15 | 1 / 0 / 0 | — | Provenance and reading CSV do not rehearse sampling design or annotation quality. [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Data quality, missingness and outliers | 10-18,27 | 2 / 2 / 2 | Q1 | [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Join validation, grouping and harmonisation | 19-28 | 2 / 2 / 2 | Q2 | Strong assignment transfer. The Week 4 brief is an assignment source. [Week 4 integration assignment](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=35762) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| NLP processing and text representations | 29-39 | 2 / 2 / 1 | Q3 | The diagnostic touches POS and NER. It skips broader text-feature work. [7 December NLP practice](https://www.moodle.uevora.pt/2627/mod/page/view.php?id=38252) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| LLM extraction and output validation | 40-42,47-48,50 | 2 / 2 / 2 | Q3 | [7 December NLP practice](https://www.moodle.uevora.pt/2627/mod/page/view.php?id=38252) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Ontologies and knowledge graphs | 43-46,49 | 2 / 2 / 2 | Q4 | [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Feature choices and interpreting results | 51-55 | 1 / 1 / 1 | Q4 | Units, temporal leakage and caution about associations are covered. Broader transformation work is thin. [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
-| Scaling, discretisation and attribute reduction (catalog only) | 51 | 1 / 0 / 0 | — | Feature definition is adjacent. Check current teaching before promoting catalog detail. [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |
-| Image, spatial, time/frequency and convolution processing (catalog only) | — | 0 / 0 / 0 | — | The F1 notice covers recognition of data types. The broader processing techniques are catalog scope here. [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |
-
-## Human–Computer Interaction
-
-Alignment including catalog-only topics is **78%**.
-
-| January facet | Level | What is established | Source |
-|---|---:|---|---|
-| Route | 2 | Current Aula 2 assigns 40% to the exam and 60% to practical work. University HCI catalogue gives 55/45; current local teaching guidance is used here. | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) · [University HCI programme, different component weighting](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=INF13186L&v=plano-estudos) |
-| Sitting | 1 | 14 January on Aula 2. Start time, room, duration and permitted resources unverified. | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) |
-| Topics | 1 | Aula 1–8 provide a course baseline. Project-specific thresholds belong to Phase 3. | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) · [HCI Phase 3 practical brief](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37341) |
-| Questions | 0 | No January format was found. Aula 8 outlines design and evaluation methods, not a model exam. | — |
-| Marking | 0 | Exam component weight exists; question-level marks are unverified. | — |
-| Paper | 0 | January question text unavailable in the sources checked. | — |
-
-Card references are one-based positions in the source file, counting only card rows. Q refers to the original timed diagnostic.
-
-| Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
-|---|---|---:|---|---|
-| Human factors, interfaces and accessibility | 1-7,35,37-38 | 1 / 1 / 1 | Q2 | Accessibility and basic interaction are stronger than perception/cognition and device taxonomy. [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) · [University HCI programme, different component weighting](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=INF13186L&v=plano-estudos) |
-| Interaction models and errors | 41-49 | 2 / 2 / 0 | — | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) · [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
-| User research, interviews and task models | 8-15,50-57 | 2 / 2 / 2 | Q1 | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
-| Scenarios, usability goals and criteria | 46,58-62 | 2 / 2 / 1 | Q1, Q3 | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
-| Conceptual models, mapping and design heuristics | 4-7,18,20-22,35-36,39 | 1 / 2 / 2 | Q2 | Add metaphor, mapping, constraints and systematic terminology from Aula 6. [HCI Aula 6, conceptual models, Norman and Nielsen design principles](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37930) |
-| Screen design, colour, typography and wording | 7,13,39 | 1 / 1 / 1 | Q2 | Colour and labeling are present. Typography, message writing and layout conventions need further work. [HCI Aula 6, conceptual models, Norman and Nielsen design principles](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37930) · [HCI Aula 7, screen design and prototyping](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37931) |
-| Prototype types, fidelity and paper design | 16-17,24 | 2 / 1 / 0 | — | Choosing a prototype is practiced; creating or comparing one is thinner. [HCI Aula 7, screen design and prototyping](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37931) |
-| User evaluation, facilitation and metric interpretation | 19,23,25-33,40,52,57,60,62 | 2 / 2 / 2 | Q3, Q4 | General evaluation transfers to theory; specific success thresholds in Q4 come from the project brief. [HCI Aula 8, user testing and heuristic evaluation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37932) |
-| Heuristic inspection workflow, severity and evaluators | 18,20-22 | 1 / 1 / 1 | Q2 | The deck gives a single issue diagnosis but lacks defined severity, independent evaluators and consolidation workflow. [HCI Aula 8, user testing and heuristic evaluation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37932) |
-| Phase 3 metrics and thresholds (project only) | 25-34 | 2 / 2 / 2 | Q3, Q4 | Outcomes are explicitly project evidence; generic metric and test-design skills already count under user evaluation. [HCI Phase 3 practical brief](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37341) |
-
 ## Software Methods
 
-Alignment including catalog-only topics is **69%**.
+Alignment including catalog-only topics is **89%**.
 
 | January facet | Level | What is established | Source |
 |---|---:|---|---|
@@ -159,21 +103,49 @@ Card references are one-based positions in the source file, counting only card r
 
 | Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
 |---|---|---:|---|---|
-| Software engineering and process models | 1-6 | 1 / 1 / 1 | Q4 | Incremental work is covered. Compare plan-driven, waterfall and reuse-oriented processes. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [University Software Methods programme](https://www.uevora.pt/estudar/cursos/cursos-formacao/oferta-atual-cursos-formacao?curso=3035&uc=INF13204L&v=plano-estudos) |
+| Software engineering and process models | 1-6,51-53 | 2 / 2 / 1 | Q4 | Contrasts iterative and incremental work and applies plan-driven versus adaptive choices. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [University Software Methods programme](https://www.uevora.pt/estudar/cursos/cursos-formacao/oferta-atual-cursos-formacao?curso=3035&uc=INF13204L&v=plano-estudos) · [Software Methods Lecture 09, agile development](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=18861) |
 | Requirements, validation and traceability | 7-14 | 2 / 2 / 2 | Q1 | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
 | UML context and use cases | 15-22 | 2 / 2 / 2 | Q2 | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
 | Class diagrams, relationships and invariants | 23-28 | 2 / 2 / 2 | Q3 | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
 | Sequence and activity diagrams | 29-34 | 2 / 2 / 1 | Q3 | The mock asks for a sequence, with no activity-diagram subtask. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
-| Agile practices | 35-36 | 1 / 0 / 1 | Q4 | Add lifecycle/roles and a trade-off exercise once tied to slides. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
-| Configuration management | 38 | 1 / 0 / 0 | — | Baseline only. Build, release and change control are thin. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
-| Git and collaboration | 37,39-41 | 2 / 2 / 0 | — | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
-| Testing, boundaries and test doubles | 42-44,46-50 | 2 / 2 / 2 | Q4 | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
-| JUnit syntax and assertions | 45,48-50 | 1 / 1 / 1 | Q4 | The mock calls for test design. It does not require compiling a test class or supplying concrete assertions. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) |
+| Agile practices | 35-36,51-54 | 2 / 1 / 1 | Q4 | Practices an incremental goal. Broader agile practices can still be revised from the lecture. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [Software Methods Lecture 09, agile development](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=18861) |
+| Configuration management | 38,55-58 | 2 / 2 / 0 | — | Practices release branching, reproducible build inputs and tracing artifacts to revisions. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [Software Methods Lecture 10, configuration management](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=18862) |
+| Git and collaboration | 37,39-41,57 | 2 / 2 / 0 | — | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [Software Methods Lecture 10, configuration management](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=18862) |
+| Testing, boundaries and test doubles | 42-44,46-50,59-60,62-63 | 2 / 2 / 2 | Q4 | [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [Software Methods Lecture 12, software tests](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37636) |
+| JUnit syntax and assertions | 45,48-50,59-63 | 2 / 2 / 1 | Q4 | Writes JUnit assertions and tests observed behavior. The diagnostic still emphasizes test design. [Current Software Methods lecture sequence 01–13](https://www.moodle.uevora.pt/2627/course/section.php?id=6668) · [Software Methods Lecture 13, unit testing and JUnit](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37635) |
 | Design patterns and model-driven development (catalog only) | — | 0 / 0 / 0 | — | Broad programme topics with no equivalent in the current visible lecture list. [University Software Methods programme](https://www.uevora.pt/estudar/cursos/cursos-formacao/oferta-atual-cursos-formacao?curso=3035&uc=INF13204L&v=plano-estudos) |
+
+## Human–Computer Interaction
+
+Alignment including catalog-only topics is **97%**.
+
+| January facet | Level | What is established | Source |
+|---|---:|---|---|
+| Route | 2 | Current Aula 2 assigns 40% to the exam and 60% to practical work. University HCI catalogue gives 55/45; current local teaching guidance is used here. | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) · [University HCI programme, different component weighting](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=INF13186L&v=plano-estudos) |
+| Sitting | 1 | 14 January on Aula 2. Start time, room, duration and permitted resources unverified. | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) |
+| Topics | 1 | Aula 1–8 provide a course baseline. Project-specific thresholds belong to Phase 3. | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) · [HCI Phase 3 practical brief](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37341) |
+| Questions | 0 | No January format was found. Aula 8 outlines design and evaluation methods, not a model exam. | — |
+| Marking | 0 | Exam component weight exists; question-level marks are unverified. | — |
+| Paper | 0 | January question text unavailable in the sources checked. | — |
+
+Card references are one-based positions in the source file, counting only card rows. Q refers to the original timed diagnostic.
+
+| Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
+|---|---|---:|---|---|
+| Human factors, interfaces and accessibility | 1-7,35,37-38,80-83 | 1 / 2 / 1 | Q2 | Adds cognitive load and multimodal feedback. Broader device classes and perception theory are still lighter. [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) · [University HCI programme, different component weighting](https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=INF13186L&v=plano-estudos) · [HCI Aula 2, interaction and usability](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) |
+| Interaction models and errors | 41-49 | 2 / 2 / 0 | — | [Current HCI Aula 2, slides 2–3, exam route and assessment split](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720) · [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
+| User research, interviews and task models | 8-15,50-57 | 2 / 2 / 2 | Q1 | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
+| Scenarios, usability goals and criteria | 46,58-62 | 2 / 2 / 1 | Q1, Q3 | [Current HCI lecture block, including Aula 1–8](https://www.moodle.uevora.pt/2627/course/section.php?id=6497) |
+| Conceptual models, mapping and design heuristics | 4-7,18,20-22,35-36,39,63-65,68 | 2 / 2 / 2 | Q2 | Adds mapping, metaphors, constraints and design diagnoses. [HCI Aula 6, conceptual models, Norman and Nielsen design principles](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37930) |
+| Screen design, colour, typography and wording | 7,13,39,66-69 | 2 / 2 / 1 | Q2 | Adds typography, actionable messages and legibility testing. [HCI Aula 6, conceptual models, Norman and Nielsen design principles](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37930) · [HCI Aula 7, screen design and prototyping](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37931) |
+| Prototype types, fidelity and paper design | 16-17,24,70-73 | 2 / 2 / 0 | — | Compares horizontal, vertical, paper and functional approaches against evaluation goals. [HCI Aula 7, screen design and prototyping](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37931) |
+| User evaluation, facilitation and metric interpretation | 19,23,25-33,40,52,57,60,62,76,79 | 2 / 2 / 2 | Q3, Q4 | Adds a dedicated task and outcomes for error recovery. [HCI Aula 8, user testing and heuristic evaluation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37932) |
+| Heuristic inspection workflow, severity and evaluators | 18,20-22,74-79 | 2 / 2 / 1 | Q2 | Practices independent evaluators, severity, consolidation and follow-up checks. [HCI Aula 8, user testing and heuristic evaluation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37932) |
+| Phase 3 metrics and thresholds (project only) | 25-34 | 2 / 2 / 2 | Q3, Q4 | Outcomes are explicitly project evidence; generic metric and test-design skills already count under user evaluation. [HCI Phase 3 practical brief](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37341) |
 
 ## Probability & Statistics
 
-Alignment including catalog-only topics is **75%**.
+Alignment including catalog-only topics is **96%**.
 
 | January facet | Level | What is established | Source |
 |---|---:|---|---|
@@ -189,13 +161,41 @@ Card references are one-based positions in the source file, counting only card r
 | Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
 |---|---|---:|---|---|
 | Probability rules, conditional probability and Bayes | 1-9 | 2 / 2 / 2 | Q1 | [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
-| Random variables and distribution functions | 10-13,17-19 | 2 / 2 / 0 | — | [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
-| Joint and marginal distributions, covariance and correlation | 12,14,19-20 | 2 / 1 / 0 | — | Single conditional calculation is lighter than a full joint-table question. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
-| Moments and generating functions | 13,15-17 | 1 / 1 / 0 | — | Generating functions are recalled. No worked derivation or shape-moment drill. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
-| Named and sampling distributions and tables | 21-30,32-34 | 2 / 1 / 1 | Q2 | Uniform calculations, memorylessness, without-replacement choice, and tail/quantile statements need more practice. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
-| Sampling, estimator properties, moments and likelihood | 31-38 | 1 / 1 / 0 | — | Bernoulli and exponential shortcuts are covered. Estimator properties, likelihood derivation and normal-parameter estimates are thin. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
-| Means and one- or two-sample confidence intervals/tests | 39-48,52 | 2 / 1 / 1 | Q3 | One-mean t practice is stronger than known-sigma, independent two-sample calculation and paired intervals. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) · [Moodle paired-samples SPSS exercise](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37062) |
-| Proportion and variance inference | 45,49-51 | 2 / 1 / 0 | — | Add intervals, target sample size and interpretation after the test statistic. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
-| Assumptions, inference errors and model checks | 40-45,52,55 | 1 / 1 / 1 | Q3, Q4 | Add Shapiro–Wilk and Levene interpretation, power, and a contextual conclusion. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
+| Random variables and distribution functions | 10-13,17-19,67-68 | 2 / 2 / 0 | — | Adds continuous interval and joint-mass interpretation. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
+| Joint and marginal distributions, covariance and correlation | 12,14,19-20,68 | 2 / 2 / 0 | — | Adds a new joint table with marginal, conditional and independence decisions. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
+| Moments and generating functions | 13,15-17,64,69,84-85 | 2 / 2 / 0 | — | Includes generating-function calculations, skewness and kurtosis. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
+| Named and sampling distributions and tables | 21-30,32-34,61-67,88 | 2 / 2 / 1 | Q2 | Adds uniform, memorylessness, without-replacement sampling and quantile-tail choice. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative probability examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499) |
+| Sampling, estimator properties, moments and likelihood | 31-38,70-72,89 | 2 / 1 / 0 | — | Adds normal-parameter estimates, estimator properties and efficiency comparison. Full likelihood derivations still need practice beyond the cards. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
+| Means and one- or two-sample confidence intervals/tests | 39-48,52,73,78-79,81 | 2 / 2 / 1 | Q3 | Adds known-sigma and paired intervals and an independent two-group calculation. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) · [Moodle paired-samples SPSS exercise](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37062) |
+| Proportion and variance inference | 45,49-51,74,82,86-87 | 2 / 2 / 0 | — | Adds proportion margin and sample-size planning plus a chi-square variance interval. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
+| Assumptions, inference errors and model checks | 40-45,52,55,75-78,80,83,88 | 2 / 2 / 1 | Q3, Q4 | Adds Shapiro–Wilk, Levene, power and contextual conclusions. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
 | Sign, signed-rank and Mann–Whitney | 53-54,57-59 | 2 / 2 / 2 | Q4 | [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) |
-| Statistical software and reporting | 56,60 | 1 / 1 / 0 | — | Run a full exercise from an output table and cite the selected row, assumptions and interval. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) · [Moodle paired-samples SPSS exercise](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37062) |
+| Statistical software and reporting | 56,60,75-78,83 | 2 / 1 / 0 | — | Practices selecting a software-output row, checking assumptions, reporting uncertainty and interpreting the result. Live software work benefits from the lecturer's separate exercises. Interpreting supplied output is covered more fully than running an analysis from raw data. [Current Statistics FUC, sections 5.2, 5.5 and p. 5](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389) · [Lecturer-posted illustrative inference and SPSS examples from other units](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975) · [Moodle paired-samples SPSS exercise](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37062) |
+
+## Data Transformation
+
+Alignment including catalog-only topics is **80%**.
+
+| January facet | Level | What is established | Source |
+|---|---:|---|---|
+| Route | 2 | Final route is exam 50% and project 50% in the current assessment block. | [Current Data assessment block and exam schedule](https://www.moodle.uevora.pt/2627/course/section.php?id=8740) |
+| Sitting | 1 | 5 January at 14:00, room 135, in Moodle. Duration, delivery and permitted resources unverified. | [Current Data assessment block and exam schedule](https://www.moodle.uevora.pt/2627/course/section.php?id=8740) |
+| Topics | 1 | F1 notice lists four early areas. Later content is supported by course materials and practice sheets. | [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) · [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |
+| Questions | 0 | The F1 notice identifies topics but gives no January task or question format. | — |
+| Marking | 0 | Exam component weight exists; January question-level points are unverified. | — |
+| Paper | 0 | January question text unavailable in the sources checked. | — |
+
+Card references are one-based positions in the source file, counting only card rows. Q refers to the original timed diagnostic.
+
+| Topic | Cards | Concepts / Applied / Q | Diagnostic | Evidence and gap |
+|---|---|---:|---|---|
+| Data types and measurement scales | 1-9,63 | 2 / 2 / 1 | Q1 | Extends examples to image, text, time-series and geospatial data. [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| Data acquisition, sources and annotation | 9-11,15,56-58,60-62 | 2 / 2 / 0 | — | Adds sampling frames, sampling bias, annotation uncertainty and agreement. [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) · [Data lecture, acquisition and annotation](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=38282) |
+| Data quality, missingness and outliers | 10-18,27,59,64-67 | 2 / 2 / 2 | Q1 | Adds quality dimensions, leakage from imputation, subgroup missingness and sensitivity to valid outliers. [Lecturer’s 29 October topics for the first continuous assessment](https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) · [Data lecture, missing values and outliers](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=38284) |
+| Join validation, grouping and harmonisation | 19-28 | 2 / 2 / 2 | Q2 | Strong assignment transfer. The Week 4 brief is an assignment source. [Week 4 integration assignment](https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=35762) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| NLP processing and text representations | 29-39,68-69 | 2 / 2 / 1 | Q3 | Adds a worked bigram example. [7 December NLP practice](https://www.moodle.uevora.pt/2627/mod/page/view.php?id=38252) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| LLM extraction and output validation | 40-42,47-48,50,62,70 | 2 / 2 / 2 | Q3 | Adds evidence-backed annotation and separate precision/recall calculations. [7 December NLP practice](https://www.moodle.uevora.pt/2627/mod/page/view.php?id=38252) · [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| Ontologies and knowledge graphs | 43-46,49 | 2 / 2 / 2 | Q4 | [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| Feature choices and interpreting results | 51-55,65,67,70 | 1 / 2 / 1 | Q4 | Adds sensitivity analysis and evaluating predicted labels. Broader numerical feature transformations are thin. [Current Data teaching topics and exercises](https://www.moodle.uevora.pt/2627/course/view.php?id=965) |
+| Scaling, discretisation and attribute reduction (catalog only) | 51 | 1 / 0 / 0 | — | Feature definition is adjacent. Check current teaching before promoting catalog detail. [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |
+| Image, spatial, time/frequency and convolution processing (catalog only) | — | 0 / 0 / 0 | — | The F1 notice covers recognition of data types. The broader processing techniques are catalog scope here. [University Data programme](https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L) |

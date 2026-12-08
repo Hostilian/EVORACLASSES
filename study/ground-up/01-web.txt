@@ -74,3 +74,17 @@ E|A server reads a booking id from an authenticated user. What extra access chec
 F|What does full-stack mean?|Working across the user interface, server behavior and data storage of an application.
 F|What is Vaadin Flow in a Java web stack?|A server-side Java framework for building web UIs from components and event handlers that interact with the browser.
 E|Sketch the path of a Vaadin button that saves a room.|A UI component triggers a server-side listener, which calls a service to validate the request and a repository to persist it. The view then reports success or displays feedback.
+@11 charts | Lecture 09 · Data visualisation | 14293 | exam_alignment_2026_12
+F|What should chart axes communicate before a reader compares values?|Quantity, units, and a consistent scale. A chart should also make its time period or category clear.
+F|When is a scatter plot a better fit than a line chart?|Use a scatter plot for paired numerical observations, such as room capacity and usage. A line suggests an ordered progression or interpolation.
+E|A housing chart has observations for January and March, with February missing. How should the series be shown?|Use dates on the x-axis and leave a gap or label the missing observation. A zero or equally spaced category label can misrepresent the data.
+E|For a bar chart comparing 24 and 25 bookings, why does an axis starting at 23 mislead?|The two bar lengths become 1 and 2 even though the counts differ by only one. Use zero for the bar baseline and label the actual values.
+@12 client-storage | Lecture 08 · Client-side storage | 14292 | exam_alignment_2026_12
+F|What can go wrong when reading JSON from localStorage?|The key may be absent, parsing may fail, the value may have the wrong shape, or browser settings may block storage. Handle each gracefully.
+E|What happens when a recent-search list expecting strings reads ["maps",7]? Give a safe implementation rule.|JSON.parse succeeds but the data fail validation. Accept a value only if Array.isArray(value) and value.every(item => typeof item === "string"); otherwise use an empty array.
+E|A recent list is ["maps","rooms","data"]. Insert "rooms" first, remove duplicates for that query and keep at most three. What code and result work?|Use [query, ...recent.filter(item => item !== query)].slice(0, 3). The result is ["rooms","maps","data"].
+@13 vaadin | Lecture 16 · Full stack and Vaadin | 14301 | exam_alignment_2026_12
+F|Where do Vaadin Flow view instances and standard click listeners run?|They run on the server. The browser presents the interface and sends interaction events to the server.
+F|Why should a Vaadin click listener delegate business work to a service?|The listener handles user input and feedback. Validation, authorization and database work can be exercised independently through the service.
+E|Sketch a Vaadin action that saves a room name from a TextField.|Create a Button with a listener. In the listener read field.getValue(), call roomService.save(name), then show a success message. On a domain validation exception, keep the input and explain the error.
+E|A Vaadin user sees older search results after saving a room. Which rendering step can refresh those results?|After the service saves, refresh the bound data provider or assign freshly queried items to the Grid. Fetch the filtered list with the current filter and update the status.

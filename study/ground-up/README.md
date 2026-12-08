@@ -2,7 +2,9 @@
 
 Start with Foundations in one course and open Exam Practice for the same module once you can explain its terms using your own examples. The module number and topic appear on every card. Study the material in English and match the topic names to the Portuguese Moodle labels below.
 
-Import **Evora-Ground-Up.apkg** into Anki. It creates five course decks, each with a Foundations and Exam Practice subdeck. The TSV is an alternative import using the Basic note type with Front, Back, Deck and Tags. Choose one import format. The existing [604-card October bank](../anki_import.txt) adds more practice, especially HTML/CSS and early probability. Its original deck and review history are independent of these new notes.
+Import **Evora-Ground-Up.apkg** to install or update the five course decks. The update adds 89 cards and keeps the original note IDs. If you already imported the APKG, use it for the update so Anki can match the corrected Statistics note and retain its schedule. The TSV is an alternative for a first import with the Basic note type and Front, Back, Deck and Tags columns.
+
+The deck has **382 cards**. In the Anki Browser, search for `tag:exam_alignment_2026_12` to see the added cards. The existing [604-card October bank](../anki_import.txt) provides extra HTML/CSS and probability practice as a separate deck.
 
 ## What to learn in order
 

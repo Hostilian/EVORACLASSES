@@ -59,3 +59,21 @@ F|What is data leakage in prediction?|Information available only later or from t
 F|Why retain the unit of measure in a chart or table?|It lets a reader interpret the numbers and avoid comparing unlike quantities such as total EUR and EUR per square meter.
 E|You want to forecast next year’s price changes. Choose a validation split.|Train on earlier periods and test on later periods. Fit transformations only on training data and prevent overlap from features derived from future observations.
 E|A plot shows income and housing prices rising together. What conclusion can the plot support?|A descriptive association over the displayed observations. Causal interpretation needs additional design, controls and evidence.
+@07 acquisition-annotation | Lecture · Data acquisition and annotation | 38282 | exam_alignment_2026_12
+F|What is a sampling frame?|The accessible set from which observations are selected. Its coverage can differ from the intended population.
+F|What should an annotation guideline record?|The unit to label, permitted values, evidence rules, how to mark uncertainty, and examples with adjudication guidance.
+F|How do annotation agreement and annotation validity differ?|Agreement measures consistency among annotators. Validity asks whether their labels represent the intended concept.
+F|What is a data-quality dimension distinct from completeness?|Uniqueness checks unintended duplicates. Validity checks allowed formats or values. Timeliness checks whether observations are recent enough for the use case.
+E|A property dataset has mostly premium listings from one city website. How would you reduce coverage bias?|Define the intended population and time period. Add permitted sources across city areas and price ranges, sample by planned strata, and report gaps for homes missing from the sampling frame.
+E|Two independent annotators agree on 42 of 50 listings. Compute raw agreement and name a limitation.|Agreement is 42/50=84%. It can be high if one label dominates. Inspect disagreements and, when suitable, add chance-adjusted agreement with the class distribution.
+E|An advert says “850 euros” with no stated period. What should an annotation store?|Store the amount as 850 EUR and the payment period as unknown. Keep the evidence span and provide an adjudication rule for similar cases.
+E|Classify a temperature measured hourly, a municipality polygon, a review sentence and a photo by data modality.|Hourly temperatures are a time series, the municipality polygon is geospatial, the sentence is text, and the photo is image data.
+@08 quality-transforms | Lecture · Missing values and outliers | 38284 | exam_alignment_2026_12
+F|Why should an imputer be fitted after the train-test split?|The training statistics should not use the test set. Fit on training data and reuse the learned rule on validation or test data.
+F|When can dropping rows with missing values distort the result?|When missingness is related to relevant variables or groups. Report the pattern and compare how the choice changes coverage and results.
+E|A missing income value appears more often in one municipality. What check and handling should you propose?|Quantify missingness by municipality and time. Investigate how values were recorded, test a defensible missing-data treatment, and compare results to a sensitivity analysis.
+E|A listed price is ten times the median but source text confirms it is a large luxury property. Should you remove it?|Treat it as a valid extreme value unless an explicit scope rule excludes it. Report the sensitivity of summaries to retained outliers and consider robust statistics.
+@09 text-validation | Practical · NLP applied to Portuguese adverts | 38252 | exam_alignment_2026_12
+F|What is an n-gram in text analysis?|A contiguous sequence of n units, often words or characters. A bigram is a sequence of two.
+E|For the tokens ["não","tem","garagem"], list the word bigrams and explain one benefit.|The bigrams are ["não tem","tem garagem"]. They preserve local context and can distinguish an absence statement from an affirmative one better than individual words alone.
+E|You have a gold set of 40 true property types. Your extractor returns 35 types, with 30 correct. Find precision and recall.|Precision is 30/35≈0.857. Recall is 30/40=0.75. Report the matching rule and separate unsupported outputs from omissions.

@@ -24,6 +24,11 @@ COURSES = {
 }
 PARENT = "Évora · Ground Up"
 TRACKS = {"F": "01 Foundations", "E": "02 Exam Practice"}
+# Keep the imported note identity when making its prompt self-contained.
+LEGACY_QUESTIONS = {
+    ("MAT02354L", "A sample has n=25, mean=52 and s=10. Find the 95% t interval using t*=2.064."):
+        "For that sample, compute the 95% t interval using t*=2.064.",
+}
 NOTE = genanki.Model(
     1567748520,
     "Évora Ground Up",
@@ -42,9 +47,11 @@ def records(path, course_id):
     topic = None
     for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("@"):
-            topic, label, resource = map(str.strip, line[1:].split("|"))
+            topic, label, resource, *section_tags = map(str.strip, line[1:].split("|"))
             if not re.fullmatch(r"\d{2} [a-z0-9-]+", topic) or not resource.isdecimal():
                 raise ValueError(f"{path.name}:{line_no}: invalid topic")
+            if any(not re.fullmatch(r"[a-z0-9_]+", tag) for tag in section_tags):
+                raise ValueError(f"{path.name}:{line_no}: invalid topic tag")
             continue
         if not line.strip():
             continue
@@ -54,7 +61,7 @@ def records(path, course_id):
         track, q, a = parts
         mod = "page" if resource == "38252" else "resource"
         source_path = f"course/view.php?id={course_id}" if int(resource) == course_id else f"mod/{mod}/view.php?id={resource}"
-        yield topic, label, BASE + source_path, track, q.strip(), a.strip()
+        yield topic, label, BASE + source_path, track, q.strip(), a.strip(), section_tags
 
 
 def verify_package(path, expected):
@@ -75,6 +82,7 @@ def build():
     decks = []
     summary = {}
     seen = set()
+    identities = set()
     tsv = ROOT / "Evora-Ground-Up.tsv"
     with tsv.open("w", encoding="utf-8", newline="") as stream:
         stream.write("#separator:tab\n#html:true\n#deck column:3\n#tags column:4\n")
@@ -85,19 +93,23 @@ def build():
                         for index, (level, name) in enumerate(TRACKS.items(), 1)}
             counts = Counter()
             topics = {}
-            for position, (topic, label, link, track, question, answer) in enumerate(records(ROOT / file, course_id), 1):
+            for position, (topic, label, link, track, question, answer, section_tags) in enumerate(records(ROOT / file, course_id), 1):
                 key = (code, question.casefold())
                 if key in seen:
                     raise ValueError(f"Duplicated question in {code}: {question}")
                 seen.add(key)
+                identity = LEGACY_QUESTIONS.get((code, question), question)
+                if (code, identity) in identities:
+                    raise ValueError(f"Duplicated note identity in {code}: {identity}")
+                identities.add((code, identity))
                 counts[track] += 1
                 topics.setdefault(topic, Counter())[track] += 1
                 topic_tag = topic.replace(" ", "_").replace("-", "_")
                 source = f'<a href="{link}">{escape(label)}</a>'
                 tags = ["evora_ground_up", code, f"module::{topic_tag}",
-                        "foundations" if track == "F" else "exam_practice"]
+                        "foundations" if track == "F" else "exam_practice", *section_tags]
                 order = f"{course_num:02}.{topic[:2]}.{position:03}"
-                note = genanki.Note(model=NOTE, guid=genanki.guid_for(PARENT, code, question),
+                note = genanki.Note(model=NOTE, guid=genanki.guid_for(PARENT, code, identity),
                                     fields=[escape(question), escape(answer),
                                             escape(f"{topic[:2]} · {label}"), source, order], tags=tags)
                 grouping[track].add_note(note)

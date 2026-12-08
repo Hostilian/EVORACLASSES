@@ -21,13 +21,13 @@ def original_cards(path):
     topic = None
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.startswith("@"):
-            topic, _, _ = line[1:].split("|")
+            topic, _, _, *section_tags = map(str.strip, line[1:].split("|"))
             topic = topic.split()[0]
         elif line.strip():
             track, question, answer = line.split("|")
             if not topic or track not in {"F", "E"} or not question.strip() or not answer.strip():
                 raise ValueError(f"{path.name}: invalid card")
-            cards.append((topic, track, question.strip(), answer.strip()))
+            cards.append((topic, track, question.strip(), answer.strip(), section_tags))
     return cards
 
 
@@ -69,13 +69,14 @@ def check_and_rank(ledger):
                 raise ValueError(f"{course['code']}: incomplete diagnostic or evidence facets")
             referenced = set()
             counts = Counter()
-            for position, (topic, track, question, answer) in enumerate(cards, 1):
+            for position, (topic, track, question, answer, section_tags) in enumerate(cards, 1):
                 front, back, deck, tags = next(tsv_rows)
                 expected_front = f"[{course['code']} {index:02}.{topic}.{position:03}] {escape(question)}"
                 expected_track = "01 Foundations" if track == "F" else "02 Exam Practice"
                 expected_tag = "foundations" if track == "F" else "exam_practice"
                 if (front != expected_front or not back.startswith(f"{escape(answer)}<br><small>")
-                        or not deck.endswith(f"::{expected_track}") or expected_tag not in tags.split()):
+                        or not deck.endswith(f"::{expected_track}")
+                        or not {expected_tag, *section_tags} <= set(tags.split())):
                     raise ValueError(f"{course['code']}: TSV differs at card {position}")
                 counts[track] += 1
 
@@ -127,8 +128,9 @@ def links(keys, sources):
 def make_report(ledger, results):
     lines = [
         "# Ground Up final-exam alignment audit", "",
-        f"Evidence checked on **{ledger['as_of']}**. Deck and diagnostics audited at "
-        f"[`{ledger['audited_commit'][:7]}`](https://github.com/Hostilian/EVORACLASSES/commit/{ledger['audited_commit']}).",
+        f"Evidence checked on **{ledger['as_of']}**. This report scores the current deck and the original timed diagnostics. "
+        f"The [original audit](https://github.com/Hostilian/EVORACLASSES/blob/{ledger['baseline_commit']}/study/ground-up/Final-Exam-Alignment.md) "
+        "records the prerevision scores.",
         "",
         "The five courses have an established exam route and usable course material. "
         "The checked sources contain no January paper or question-by-question marking scheme. "
@@ -166,7 +168,7 @@ def make_report(ledger, results):
                   "|---|---|",
                   "| Five course decks above | Primary recall and applied card bank, ranked by the same rubric. |",
                   "| [Final-Exam-Diagnostics.md](Final-Exam-Diagnostics.md) | Timed application, ranked separately by section. |",
-                  "| [Evora-Ground-Up.tsv](Evora-Ground-Up.tsv) | Import copy of all five sets. The audit checks its 293 questions, answers and track mappings against their sources. |",
+                  f"| [Evora-Ground-Up.tsv](Evora-Ground-Up.tsv) | Import copy of all five sets. The audit checks its {sum(row['counts'].total() for row in results)} questions, answers and track mappings against the card source files. |",
                   "| [README.md](README.md), repository README and Anki import page | Navigation and study instructions. |",
                   "| [build.py](build.py), [validation.json](validation.json) | Export and integrity checks. |",
                   "",
@@ -175,13 +177,13 @@ def make_report(ledger, results):
                   "- Give concepts, applied cards and diagnostic questions separate 0–2 ratings. **0** means absent, **1** means partial or a single narrow example, and **2** means representative coverage at the listed topic level. These are qualitative ratings made from the mapped items.",
                   "- Alignment is **60% concepts + 40% applied Anki**. Diagnostics use their own 0–2 ratings. Catalog-only topics and project-only thresholds are excluded from the core denominator. The course sections show sensitivity when catalog-only topics are included.",
                   "- Evidence uses six equally weighted facets. **2** means confirmed for the current route or sitting, **1** means partial or indirect evidence, and **0** means unverified. A course title, project brief or earlier test can support preparation without establishing a January question or its marks.",
-                  "- All 293 cards were mapped. The reproducible checks cover the contents and export mapping. They do not measure correctness of every answer or a correlation to exam scores. A direct validation requires a released comparable paper and rubric, and should score methods and marks separately.",
+                  "- Every card was mapped. The reproducible checks cover the contents and export mapping. They do not measure correctness of every answer or a correlation to exam scores. A direct validation requires a released comparable paper and rubric, and should score methods and marks separately.",
                   "- The 604-card October bank was consulted for known overlap and gaps. Its coverage is outside the scoring denominator.",
                   "",
                   "## Answer and card-design checks", "",
-                  "I spot-checked 43 existing answers across the five courses, including box sizing, UML relationships, probability and inference calculations, "
-                  "join cardinality and SUS scoring. These checks support the sampled answers only. Statistics card 47 opens with “For that sample”. "
-                  "Its interval is correct with the previous card's inputs, but the question needs the sample mean, standard deviation and sample size when used by itself.",
+                  "The original audit spot-checked 43 answers, including box sizing, UML relationships, probability and inference calculations, "
+                  "join cardinality and SUS scoring. This revision makes Statistics card 47 self-contained with the sample size, mean and standard deviation. "
+                  "It preserves that card's original Anki note identifier. Find the added cards with `tag:exam_alignment_2026_12`.",
                   "",
                   "[Exam gap drills](Exam-Gap-Drills.md) address the first five gaps using new scenarios.",
                   ""])

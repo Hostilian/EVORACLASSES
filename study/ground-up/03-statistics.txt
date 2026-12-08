@@ -49,7 +49,7 @@ F|When do you use Welch's t test?|For a mean difference between independent grou
 F|How do you choose a one- or two-sided alternative?|Use the research question and pre-specified direction before inspecting results. A question asking whether a value differs calls for both tails.
 F|What assumptions should you check before a classical variance test?|Independent observations and approximately normal populations. F and chi-square variance tests can be sensitive to departures from normality.
 E|n=25, mean=52, s=10, test H₀: μ=50. Compute t and degrees of freedom.|t=(52−50)/(10/√25)=1. df=24. For a two-sided 5% test, do not reject because the absolute t statistic of 1 is below about 2.064.
-E|For that sample, compute the 95% t interval using t*=2.064.|52±2.064×2 = [47.872,56.128]. The interval contains 50.
+E|A sample has n=25, mean=52 and s=10. Find the 95% t interval using t*=2.064.|SE is 10/√25=2. The interval is 52±2.064×2 = [47.872,56.128]. Under the one-sample t assumptions, this interval estimates the population mean.
 E|The same 15 users are measured before and after a change. What data and test statistic do you work with?|Compute 15 after-minus-before differences. Use t=mean difference/(SD of differences/√15), df=14, if assumptions are reasonable.
 E|Of 100 independent observations, 60 are successes. Test H₀:p=0.50 with a two-sided z approximation.|SE under H₀ = √(0.5×0.5/100)=0.05; z=2. p≈0.0455. Reject at 5% under the model.
 E|Normal sample has n=11 and s²=36. For H₀: σ²=25, compute the variance test statistic.|χ²=(n−1)s²/σ₀²=10×36/25=14.4, df=10. Use tails dictated by the alternative.
@@ -64,3 +64,36 @@ E|Before and after scores are clearly skewed, with paired measurements. Which ro
 E|For signed differences −1, +3, −2 and +4 with no ties, find the positive and negative signed-rank sums.|Absolute ranks are 1,3,2,4. Positive sum 3+4=7. Negative sum 1+2=3.
 E|Two independent groups are scored on a 1–5 ordinal scale. Choose a rank test and mention one output consideration.|Mann–Whitney U. Ties are likely; use a tie-aware implementation and limit the interpretation unless distributional shapes justify a location claim.
 E|Your SPSS test is significant but the data import treated blank values as zero. What do you do?|Check missing-value definitions, re-import or recode accurately, rerun the analysis and report any change in sample size and conclusion.
+@07 distributions-worked | FUC and illustrative questions · Probability models and transformations | 27499 | exam_alignment_2026_12
+F|What is the memoryless survival identity for a nonnegative waiting time?|For times s and t with positive conditioning probability, P(T>s+t given T>s)=P(T>t). An exponential lifetime satisfies it.
+F|When should a finite-population count use a hypergeometric model?|Use it when sampling a fixed number without replacement from a population with a fixed number of successes.
+F|For a continuous uniform variable on [a,b], how do you find the probability of an interval?|Intersect it with [a,b] and divide its resulting length by b−a. A single point has probability zero.
+F|How can you obtain variance from a probability-generating function G for a count X?|E(X)=G′(1) and E[X(X−1)]=G″(1) when the derivatives give finite moments. Then Var(X)=G″(1)+G′(1)−G′(1)².
+E|In a box of 10 bulbs, 3 are defective. Choose 2 without replacement. What is P(exactly one defective)?|Use C(3,1)C(7,1)/C(10,2)=21/45=7/15.
+E|For T exponential with mean 4, calculate P(T>10 given T>6).|Use memorylessness for the additional four units. P(T>4)=exp(−4/4)=e⁻¹≈0.3679.
+E|X is uniform on [2,10]. Find P(4<X<8) and P(X=8).|The first probability is (8−4)/(10−2)=0.5. The second is zero because X is continuous.
+E|A joint PMF has P(0,0)=0.20, P(0,1)=0.30, P(1,0)=0.10, P(1,1)=0.40, with X listed first. Find P(X=1), P(Y=1 given X=1), and decide independence.|P(X=1)=0.50 and P(Y=1 given X=1)=0.40/0.50=0.80. Since P(Y=1)=0.70, they are dependent.
+E|A count has G(s)=0.2+0.3s+0.5s². Find its mean and variance.|G′(1)=1.3 and G″(1)=1.0. Variance is 1.0+1.3−1.3²=0.61.
+@08 estimation-worked | FUC and illustrative inference questions · Estimation | 36975 | exam_alignment_2026_12
+F|What is the difference between unbiasedness and consistency?|An unbiased estimator has expected value equal to the parameter at a given sample size. A consistent one converges in probability to the parameter as sample size grows.
+F|How does the normal-model maximum-likelihood variance estimator differ from the usual unbiased sample variance?|With unknown mean, the normal MLE divides the sum of squared residuals by n. The usual unbiased sample variance divides by n−1 under independent sampling.
+E|Under an independent normal model, data are 2, 4 and 6. Estimate μ and σ² by maximum likelihood.|μ̂=4. The squared residuals sum to 8, yielding σ̂²=8/3. The unbiased variance estimate would be 4.
+E|A normal population has known σ=4. A random sample of 64 has mean 52. Find the 95% normal confidence interval using z*=1.96.|SE=4/8=0.5. The interval is 52±0.98 = [51.02,52.98].
+E|Plan a two-sided 95% proportion estimate with margin of error at most 0.05 and no prior estimate of p. Use z*=1.96.|Use conservative p=0.5 under the simple random sample approximation. n≥1.96²×0.25/0.05²=384.16, so take at least 385.
+@09 test-selection | FUC and illustrative SPSS questions · Choosing, checking, and reporting tests | 36975 | exam_alignment_2026_12
+F|What does a small Shapiro–Wilk p-value indicate under its null hypothesis?|Evidence against normality. A large p-value alone does not establish normality. Inspect the distribution and choose diagnostics suited to the design, such as paired differences for a paired t test.
+F|Which null hypothesis does Levene's test assess?|Equal population variances across the groups. Welch's test can be used for independent-group means without assuming equal variances.
+F|What is statistical power at a specified alternative?|The probability of rejecting H₀ when that alternative is true. It is 1−β for that alternative.
+E|Independent groups have approximately normal within-group observations. Levene reports p=0.005. The Welch row has p=0.039 and a 95% interval [0.13,4.67] hours for A−B. What should you report at 5%?|Report the Welch row and why it fits the independent-group design. Reject H₀ of equal means. The interval estimates that mean A exceeds mean B by 0.13 to 4.67 hours.
+E|Nine paired observations give mean after-minus-before difference 3 and SD of differences 3. Use t*=2.306 for a 95% interval. What is the result?|SE=3/√9=1. Use 3±2.306×1 = [0.694,5.306], assuming the pair differences support t inference.
+E|A proposed test has 80% power at a mean change of 2. At that change, what is the probability of failing to reject H₀?|β=1−0.80=0.20 for that specified change and design.
+E|Independent groups have nA=9, sA=6, nB=16, sB=4 and a mean difference A−B=5. Find the Welch SE and t for H₀ of no difference.|SE=√(36/9+16/16)=√5≈2.236. The statistic is 5/√5≈2.236. Use Welch degrees of freedom for inference.
+E|For p̂=0.60 and n=100, use z*=1.96 for an approximate 95% Wald interval. What is the margin of error?|SE for the interval is √(0.60×0.40/100)≈0.0490. Margin≈0.0960, giving roughly [0.504,0.696]. Check the large-sample conditions.
+E|Which details should a complete written answer give when interpreting a statistical output table?|State the hypotheses and method, link the assumptions and evidence to the chosen row, quote the statistic or interval and relevant p-value, and conclude about the original question.
+@10 shape-and-tails | FUC and illustrative questions · Moments and quantile tables | 27499 | exam_alignment_2026_12
+F|What does positive skewness indicate in a distribution with a finite third moment?|The standardized third central moment is positive. It usually reflects more pronounced right-tail observations, and it does not determine the median by itself.
+F|What does population kurtosis measure in terms of moments?|It is the fourth central moment divided by the variance squared, when finite and variance is positive. A normal distribution has kurtosis 3, or excess kurtosis 0.
+F|Which endpoint of a normal-population variance interval uses the larger chi-square quantile?|The lower endpoint divides (n−1)s² by the larger quantile. The upper endpoint divides by the smaller quantile.
+E|A normal random sample has n=11 and s²=36. For a 95% variance interval use chi-square quantiles 3.247 and 20.483. Find the endpoints.|Use [360/20.483,360/3.247] ≈ [17.58,110.87] in squared measurement units.
+E|For df=24 the t quantiles at 0.95 and 0.975 are 1.711 and 2.064. Which rejects a two-sided test at 5%, and which a right-sided test at 5%?|Use 2.064 for the absolute t in the two-sided test because each tail receives 2.5%. Use 1.711 for the right-sided test because the upper tail receives 5%.
+E|Two unbiased estimators for the same parameter have variances 4 and 9 at the same sample size. Which is more efficient under variance comparison?|The estimator with variance 4. With both unbiased, lower variance also gives lower mean-squared error.

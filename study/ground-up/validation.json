@@ -1,11 +1,11 @@
 {
-  "total": 293,
+  "total": 382,
   "courses": {
     "INF13207L": {
       "course": "Web Technologies",
       "tracks": {
-        "F": 42,
-        "E": 24
+        "F": 47,
+        "E": 30
       },
       "topics": {
         "01 web-basics": {
@@ -47,14 +47,26 @@
         "10 full-stack": {
           "F": 2,
           "E": 1
+        },
+        "11 charts": {
+          "F": 2,
+          "E": 2
+        },
+        "12 client-storage": {
+          "F": 1,
+          "E": 2
+        },
+        "13 vaadin": {
+          "F": 2,
+          "E": 2
         }
       }
     },
     "INF13204L": {
       "course": "Software Methods",
       "tracks": {
-        "F": 34,
-        "E": 16
+        "F": 40,
+        "E": 23
       },
       "topics": {
         "01 systems-process": {
@@ -84,14 +96,26 @@
         "07 testing": {
           "F": 6,
           "E": 3
+        },
+        "08 process-agile": {
+          "F": 2,
+          "E": 2
+        },
+        "09 release-control": {
+          "F": 2,
+          "E": 2
+        },
+        "10 test-validation": {
+          "F": 2,
+          "E": 3
         }
       }
     },
     "MAT02354L": {
       "course": "Statistics",
       "tracks": {
-        "F": 35,
-        "E": 25
+        "F": 47,
+        "E": 42
       },
       "topics": {
         "01 numeracy": {
@@ -117,14 +141,30 @@
         "06 ranks-and-software": {
           "F": 4,
           "E": 4
+        },
+        "07 distributions-worked": {
+          "F": 4,
+          "E": 5
+        },
+        "08 estimation-worked": {
+          "F": 2,
+          "E": 3
+        },
+        "09 test-selection": {
+          "F": 3,
+          "E": 6
+        },
+        "10 shape-and-tails": {
+          "F": 3,
+          "E": 3
         }
       }
     },
     "INF14387L": {
       "course": "Data Transformation",
       "tracks": {
-        "F": 35,
-        "E": 20
+        "F": 42,
+        "E": 28
       },
       "topics": {
         "01 python": {
@@ -150,14 +190,26 @@
         "06 communicate": {
           "F": 3,
           "E": 2
+        },
+        "07 acquisition-annotation": {
+          "F": 4,
+          "E": 4
+        },
+        "08 quality-transforms": {
+          "F": 2,
+          "E": 2
+        },
+        "09 text-validation": {
+          "F": 1,
+          "E": 2
         }
       }
     },
     "INF13186L": {
       "course": "HCI",
       "tracks": {
-        "F": 39,
-        "E": 23
+        "F": 50,
+        "E": 33
       },
       "topics": {
         "01 people-interface": {
@@ -191,12 +243,28 @@
         "08 scenarios": {
           "F": 3,
           "E": 2
+        },
+        "09 screen-design": {
+          "F": 4,
+          "E": 3
+        },
+        "10 prototyping": {
+          "F": 2,
+          "E": 2
+        },
+        "11 heuristic-severity": {
+          "F": 3,
+          "E": 3
+        },
+        "12 human-factors": {
+          "F": 2,
+          "E": 2
         }
       }
     }
   },
   "hashes": {
-    "Evora-Ground-Up.apkg": "5c84d89a899db050d676873048a75b5d2f111906b0f5d175276ef1c3a6713022",
-    "Evora-Ground-Up.tsv": "87d2509ccd372c44f139ad08b229d05844e94a9dcfc275a230ba11a5e9660357"
+    "Evora-Ground-Up.apkg": "da133bb82c10ee42c261bb1ac204b1ad6d83e22a0e3b062570bede37d27280f5",
+    "Evora-Ground-Up.tsv": "3fc89b185473293ca0d0531328314277bab83b9ca6986dc7752e61834d8720e8"
   }
 }
