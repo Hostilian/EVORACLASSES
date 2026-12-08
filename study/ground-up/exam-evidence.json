@@ -1,0 +1,1151 @@
+{
+  "as_of": "2026-12-08",
+  "audited_commit": "f55a824a131875f44158dcc43a8c9ec246351be1",
+  "sources": {
+    "webRules": [
+      "Current teaching assessment rules",
+      "https://www.moodle.uevora.pt/2627/mod/page/view.php?id=14281",
+      "current"
+    ],
+    "webCourse": [
+      "Current Web Moodle course calendar",
+      "https://www.moodle.uevora.pt/2627/course/view.php?id=737",
+      "current"
+    ],
+    "webTheory": [
+      "Current Web lecture sequence 01–16, including F1 and F2 topic boundaries",
+      "https://www.moodle.uevora.pt/2627/course/section.php?id=7500",
+      "current"
+    ],
+    "webCatalog": [
+      "University Web programme",
+      "https://www.uevora.pt/estudar/cursos/licenciaturas?cod=9119&uc=INF13207L&v=plano-estudos",
+      "catalog"
+    ],
+    "mdsRules": [
+      "Current Software Methods rules and normal exam date",
+      "https://www.moodle.uevora.pt/2627/mod/page/view.php?id=18845",
+      "current"
+    ],
+    "mdsTheory": [
+      "Current Software Methods lecture sequence 01–13",
+      "https://www.moodle.uevora.pt/2627/course/section.php?id=6668",
+      "current"
+    ],
+    "mdsSecond": [
+      "Lecturer announcement for the December continuous test",
+      "https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=7836",
+      "continuous"
+    ],
+    "mdsCatalog": [
+      "University Software Methods programme",
+      "https://www.uevora.pt/estudar/cursos/cursos-formacao/oferta-atual-cursos-formacao?curso=3035&uc=INF13204L&v=plano-estudos",
+      "catalog"
+    ],
+    "statsFuc": [
+      "Current Statistics FUC, sections 5.2, 5.5 and p. 5",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=16389",
+      "current"
+    ],
+    "statsCatalog": [
+      "University Statistics programme",
+      "https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=MAT02354L&v=plano-estudos",
+      "catalog"
+    ],
+    "statsEarly": [
+      "Lecturer-posted illustrative probability examples from other units",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=27499",
+      "example"
+    ],
+    "statsLate": [
+      "Lecturer-posted illustrative inference and SPSS examples from other units",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=36975",
+      "example"
+    ],
+    "statsPractice": [
+      "Moodle paired-samples SPSS exercise",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37062",
+      "current"
+    ],
+    "statsF1": [
+      "October continuous test logistics, materials and duration",
+      "https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4104",
+      "continuous"
+    ],
+    "dataRules": [
+      "Current Data assessment block and exam schedule",
+      "https://www.moodle.uevora.pt/2627/course/section.php?id=8740",
+      "current"
+    ],
+    "dataTheory": [
+      "Current Data teaching topics and exercises",
+      "https://www.moodle.uevora.pt/2627/course/view.php?id=965",
+      "current"
+    ],
+    "dataF1": [
+      "Lecturer’s 29 October topics for the first continuous assessment",
+      "https://www.moodle.uevora.pt/2627/mod/forum/discuss.php?d=4168",
+      "continuous"
+    ],
+    "dataJoin": [
+      "Week 4 integration assignment",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=35762",
+      "project"
+    ],
+    "dataNlp": [
+      "7 December NLP practice",
+      "https://www.moodle.uevora.pt/2627/mod/page/view.php?id=38252",
+      "current"
+    ],
+    "dataCatalog": [
+      "University Data programme",
+      "https://www.uevora.pt/estudar/estudantes-ue/optativas-livres?curso=2614&uc=INF14387L",
+      "catalog"
+    ],
+    "hciRules": [
+      "Current HCI Aula 2, slides 2–3, exam route and assessment split",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=24720",
+      "current"
+    ],
+    "hciTheory": [
+      "Current HCI lecture block, including Aula 1–8",
+      "https://www.moodle.uevora.pt/2627/course/section.php?id=6497",
+      "current"
+    ],
+    "hciDesign": [
+      "HCI Aula 6, conceptual models, Norman and Nielsen design principles",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37930",
+      "current"
+    ],
+    "hciPrototypes": [
+      "HCI Aula 7, screen design and prototyping",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37931",
+      "current"
+    ],
+    "hciEval": [
+      "HCI Aula 8, user testing and heuristic evaluation",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37932",
+      "current"
+    ],
+    "hciProject": [
+      "HCI Phase 3 practical brief",
+      "https://www.moodle.uevora.pt/2627/mod/resource/view.php?id=37341",
+      "project"
+    ],
+    "hciCatalog": [
+      "University HCI programme, different component weighting",
+      "https://www.uevora.pt/estudar/cursos/licenciaturas?cod=L227&uc=INF13186L&v=plano-estudos",
+      "catalog"
+    ]
+  },
+  "courses": [
+    {
+      "code": "INF13207L",
+      "name": "Web Technologies",
+      "file": "01-web.txt",
+      "final": {
+        "route": {
+          "level": 2,
+          "summary": "Written exam route with a 60% exam and two 20% mandatory practical projects.",
+          "sources": [
+            "webRules",
+            "webCatalog"
+          ]
+        },
+        "sitting": {
+          "level": 1,
+          "summary": "11 January according to the current course calendar. Paper duration and permitted resources were unverified.",
+          "sources": [
+            "webCourse",
+            "webRules"
+          ]
+        },
+        "topics": {
+          "level": 1,
+          "summary": "Lectures 01–16 are visible. The labels for F1 and F2 delimit continuous tests.",
+          "sources": [
+            "webTheory"
+          ]
+        },
+        "questions": {
+          "level": 0,
+          "summary": "No January question structure, model or comparable paper was found in the sources checked.",
+          "sources": []
+        },
+        "marking": {
+          "level": 0,
+          "summary": "Written component weight and minimum exist; internal marking distribution is unverified.",
+          "sources": []
+        },
+        "paper": {
+          "level": 0,
+          "summary": "January question text unavailable in the sources checked.",
+          "sources": []
+        }
+      },
+      "domains": [
+        {
+          "topic": "Web, HTML and relative URLs",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "1-8",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "CSS selectors, box, layout and responsive design",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "9-16",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            1
+          ],
+          "note": "Old bank has more specificity and layout tracing."
+        },
+        {
+          "topic": "Forms, request methods and validation",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "17-21",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "JavaScript, DOM and events",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "22-29,31",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "The mock covers async, with no independent DOM/array tracing question."
+        },
+        {
+          "topic": "Promises, fetch, JSON and CORS",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "26-27,30,32-33,37",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            2
+          ]
+        },
+        {
+          "topic": "Client-side storage",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "34-35,38",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 0,
+          "questions": []
+        },
+        {
+          "topic": "Data visualisation",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "36,39",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Two chart-choice cards. No chart-code or design drill."
+        },
+        {
+          "topic": "HTTP server, Java and Spring MVC",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "40-46",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3
+          ]
+        },
+        {
+          "topic": "Persistence, transactions, JDBC and JPA",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "47-52",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3
+          ]
+        },
+        {
+          "topic": "Cookies, sessions and access control",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "53-58",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            4
+          ]
+        },
+        {
+          "topic": "Defensive Web concepts",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "29,56,59-63",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 2,
+          "questions": [
+            4
+          ],
+          "note": "The cards apply only a subset of the controls they explain."
+        },
+        {
+          "topic": "Full stack and Vaadin",
+          "sources": [
+            "webTheory"
+          ],
+          "cards": "64-66",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Basic lifecycle sketch. No concrete component implementation."
+        },
+        {
+          "topic": "Requirements, usability and interaction quality",
+          "sources": [
+            "webCatalog"
+          ],
+          "cards": "8,19",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            1
+          ],
+          "note": "Adjacent to posted practical skills; catalog wording is broader.",
+          "catalog_extension": true
+        },
+        {
+          "topic": "Deployment, WebContainers and progressive Web apps",
+          "sources": [
+            "webCatalog"
+          ],
+          "cards": "",
+          "concept": 0,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Current final inclusion unverified.",
+          "catalog_extension": true
+        },
+        {
+          "topic": "Quality-of-service metrics and tools",
+          "sources": [
+            "webCatalog"
+          ],
+          "cards": "",
+          "concept": 0,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Current final inclusion unverified.",
+          "catalog_extension": true
+        }
+      ]
+    },
+    {
+      "code": "INF13204L",
+      "name": "Software Methods",
+      "file": "02-methods.txt",
+      "final": {
+        "route": {
+          "level": 2,
+          "summary": "Normal written exam worth 60%, mandatory final project worth 40%.",
+          "sources": [
+            "mdsRules"
+          ]
+        },
+        "sitting": {
+          "level": 1,
+          "summary": "8 January listed in current rules. January room, timing and permitted resources unverified.",
+          "sources": [
+            "mdsRules"
+          ]
+        },
+        "topics": {
+          "level": 1,
+          "summary": "Current lecture list includes UML, agile, configuration, Git, testing and JUnit.",
+          "sources": [
+            "mdsTheory",
+            "mdsCatalog"
+          ]
+        },
+        "questions": {
+          "level": 0,
+          "summary": "December test announcement gives logistics only. No January format was found.",
+          "sources": []
+        },
+        "marking": {
+          "level": 0,
+          "summary": "Exam component rules exist; question-level weights are unverified.",
+          "sources": []
+        },
+        "paper": {
+          "level": 0,
+          "summary": "January question text unavailable in the sources checked.",
+          "sources": []
+        }
+      },
+      "domains": [
+        {
+          "topic": "Software engineering and process models",
+          "sources": [
+            "mdsTheory",
+            "mdsCatalog"
+          ],
+          "cards": "1-6",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            4
+          ],
+          "note": "Incremental work is covered. Compare plan-driven, waterfall and reuse-oriented processes."
+        },
+        {
+          "topic": "Requirements, validation and traceability",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "7-14",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "UML context and use cases",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "15-22",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            2
+          ]
+        },
+        {
+          "topic": "Class diagrams, relationships and invariants",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "23-28",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3
+          ]
+        },
+        {
+          "topic": "Sequence and activity diagrams",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "29-34",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            3
+          ],
+          "note": "The mock asks for a sequence, with no activity-diagram subtask."
+        },
+        {
+          "topic": "Agile practices",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "35-36",
+          "concept": 1,
+          "applied": 0,
+          "diagnostic": 1,
+          "questions": [
+            4
+          ],
+          "note": "Add lifecycle/roles and a trade-off exercise once tied to slides."
+        },
+        {
+          "topic": "Configuration management",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "38",
+          "concept": 1,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Baseline only. Build, release and change control are thin."
+        },
+        {
+          "topic": "Git and collaboration",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "37,39-41",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 0,
+          "questions": []
+        },
+        {
+          "topic": "Testing, boundaries and test doubles",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "42-44,46-50",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            4
+          ]
+        },
+        {
+          "topic": "JUnit syntax and assertions",
+          "sources": [
+            "mdsTheory"
+          ],
+          "cards": "45,48-50",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            4
+          ],
+          "note": "The mock calls for test design. It does not require compiling a test class or supplying concrete assertions."
+        },
+        {
+          "topic": "Design patterns and model-driven development",
+          "sources": [
+            "mdsCatalog"
+          ],
+          "cards": "",
+          "concept": 0,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Broad programme topics with no equivalent in the current visible lecture list.",
+          "catalog_extension": true
+        }
+      ]
+    },
+    {
+      "code": "MAT02354L",
+      "name": "Probability & Statistics",
+      "file": "03-statistics.txt",
+      "final": {
+        "route": {
+          "level": 2,
+          "summary": "The current FUC explicitly lists a final exam route.",
+          "sources": [
+            "statsFuc"
+          ]
+        },
+        "sitting": {
+          "level": 1,
+          "summary": "15 January, 09:00–13:00 in the FUC. Actual duration, aids and room unverified. October rules refer to the October test.",
+          "sources": [
+            "statsFuc",
+            "statsF1"
+          ]
+        },
+        "topics": {
+          "level": 1,
+          "summary": "Eight FUC modules give detailed scope evidence. No January topic-by-topic blueprint was found.",
+          "sources": [
+            "statsFuc",
+            "statsCatalog"
+          ]
+        },
+        "questions": {
+          "level": 1,
+          "summary": "Two lecturer-posted collections from other units show plausible calculation, justification and SPSS-output exercises.",
+          "sources": [
+            "statsEarly",
+            "statsLate"
+          ]
+        },
+        "marking": {
+          "level": 0,
+          "summary": "Examples show answer expectations, with no January point allocation.",
+          "sources": []
+        },
+        "paper": {
+          "level": 0,
+          "summary": "January question text unavailable in the sources checked.",
+          "sources": []
+        }
+      },
+      "domains": [
+        {
+          "topic": "Probability rules, conditional probability and Bayes",
+          "sources": [
+            "statsFuc",
+            "statsEarly"
+          ],
+          "cards": "1-9",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "Random variables and distribution functions",
+          "sources": [
+            "statsFuc",
+            "statsEarly"
+          ],
+          "cards": "10-13,17-19",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 0,
+          "questions": []
+        },
+        {
+          "topic": "Joint and marginal distributions, covariance and correlation",
+          "sources": [
+            "statsFuc",
+            "statsEarly"
+          ],
+          "cards": "12,14,19-20",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Single conditional calculation is lighter than a full joint-table question."
+        },
+        {
+          "topic": "Moments and generating functions",
+          "sources": [
+            "statsFuc",
+            "statsEarly"
+          ],
+          "cards": "13,15-17",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Generating functions are recalled. No worked derivation or shape-moment drill."
+        },
+        {
+          "topic": "Named and sampling distributions and tables",
+          "sources": [
+            "statsFuc",
+            "statsEarly"
+          ],
+          "cards": "21-30,32-34",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            2
+          ],
+          "note": "Uniform calculations, memorylessness, without-replacement choice, and tail/quantile statements need more practice."
+        },
+        {
+          "topic": "Sampling, estimator properties, moments and likelihood",
+          "sources": [
+            "statsFuc",
+            "statsLate"
+          ],
+          "cards": "31-38",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Bernoulli and exponential shortcuts are covered. Estimator properties, likelihood derivation and normal-parameter estimates are thin."
+        },
+        {
+          "topic": "Means and one- or two-sample confidence intervals/tests",
+          "sources": [
+            "statsFuc",
+            "statsLate",
+            "statsPractice"
+          ],
+          "cards": "39-48,52",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            3
+          ],
+          "note": "One-mean t practice is stronger than known-sigma, independent two-sample calculation and paired intervals."
+        },
+        {
+          "topic": "Proportion and variance inference",
+          "sources": [
+            "statsFuc",
+            "statsLate"
+          ],
+          "cards": "45,49-51",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Add intervals, target sample size and interpretation after the test statistic."
+        },
+        {
+          "topic": "Assumptions, inference errors and model checks",
+          "sources": [
+            "statsFuc",
+            "statsLate"
+          ],
+          "cards": "40-45,52,55",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            3,
+            4
+          ],
+          "note": "Add Shapiro–Wilk and Levene interpretation, power, and a contextual conclusion."
+        },
+        {
+          "topic": "Sign, signed-rank and Mann–Whitney",
+          "sources": [
+            "statsFuc",
+            "statsLate"
+          ],
+          "cards": "53-54,57-59",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            4
+          ]
+        },
+        {
+          "topic": "Statistical software and reporting",
+          "sources": [
+            "statsFuc",
+            "statsLate",
+            "statsPractice"
+          ],
+          "cards": "56,60",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Run a full exercise from an output table and cite the selected row, assumptions and interval."
+        }
+      ]
+    },
+    {
+      "code": "INF14387L",
+      "name": "Data Transformation",
+      "file": "04-data.txt",
+      "final": {
+        "route": {
+          "level": 2,
+          "summary": "Final route is exam 50% and project 50% in the current assessment block.",
+          "sources": [
+            "dataRules"
+          ]
+        },
+        "sitting": {
+          "level": 1,
+          "summary": "5 January at 14:00, room 135, in Moodle. Duration, delivery and permitted resources unverified.",
+          "sources": [
+            "dataRules"
+          ]
+        },
+        "topics": {
+          "level": 1,
+          "summary": "F1 notice lists four early areas. Later content is supported by course materials and practice sheets.",
+          "sources": [
+            "dataF1",
+            "dataTheory",
+            "dataCatalog"
+          ]
+        },
+        "questions": {
+          "level": 0,
+          "summary": "The F1 notice identifies topics but gives no January task or question format.",
+          "sources": []
+        },
+        "marking": {
+          "level": 0,
+          "summary": "Exam component weight exists; January question-level points are unverified.",
+          "sources": []
+        },
+        "paper": {
+          "level": 0,
+          "summary": "January question text unavailable in the sources checked.",
+          "sources": []
+        }
+      },
+      "domains": [
+        {
+          "topic": "Data types and measurement scales",
+          "sources": [
+            "dataF1",
+            "dataTheory"
+          ],
+          "cards": "1-9",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            1
+          ],
+          "note": "Cards give tabular examples. Add wider modalities from the F1 list."
+        },
+        {
+          "topic": "Data acquisition, sources and annotation",
+          "sources": [
+            "dataF1",
+            "dataTheory"
+          ],
+          "cards": "9-11,15",
+          "concept": 1,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Provenance and reading CSV do not rehearse sampling design or annotation quality."
+        },
+        {
+          "topic": "Data quality, missingness and outliers",
+          "sources": [
+            "dataF1",
+            "dataTheory"
+          ],
+          "cards": "10-18,27",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "Join validation, grouping and harmonisation",
+          "sources": [
+            "dataJoin",
+            "dataTheory"
+          ],
+          "cards": "19-28",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            2
+          ],
+          "note": "Strong assignment transfer. The Week 4 brief is an assignment source."
+        },
+        {
+          "topic": "NLP processing and text representations",
+          "sources": [
+            "dataNlp",
+            "dataTheory"
+          ],
+          "cards": "29-39",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            3
+          ],
+          "note": "The diagnostic touches POS and NER. It skips broader text-feature work."
+        },
+        {
+          "topic": "LLM extraction and output validation",
+          "sources": [
+            "dataNlp",
+            "dataTheory"
+          ],
+          "cards": "40-42,47-48,50",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3
+          ]
+        },
+        {
+          "topic": "Ontologies and knowledge graphs",
+          "sources": [
+            "dataTheory"
+          ],
+          "cards": "43-46,49",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            4
+          ]
+        },
+        {
+          "topic": "Feature choices and interpreting results",
+          "sources": [
+            "dataTheory"
+          ],
+          "cards": "51-55",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            4
+          ],
+          "note": "Units, temporal leakage and caution about associations are covered. Broader transformation work is thin."
+        },
+        {
+          "topic": "Scaling, discretisation and attribute reduction",
+          "sources": [
+            "dataCatalog"
+          ],
+          "cards": "51",
+          "concept": 1,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Feature definition is adjacent. Check current teaching before promoting catalog detail.",
+          "catalog_extension": true
+        },
+        {
+          "topic": "Image, spatial, time/frequency and convolution processing",
+          "sources": [
+            "dataCatalog"
+          ],
+          "cards": "",
+          "concept": 0,
+          "applied": 0,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "The F1 notice covers recognition of data types. The broader processing techniques are catalog scope here.",
+          "catalog_extension": true
+        }
+      ]
+    },
+    {
+      "code": "INF13186L",
+      "name": "Human–Computer Interaction",
+      "file": "05-hci.txt",
+      "final": {
+        "route": {
+          "level": 2,
+          "summary": "Current Aula 2 assigns 40% to the exam and 60% to practical work. University HCI catalogue gives 55/45; current local teaching guidance is used here.",
+          "sources": [
+            "hciRules",
+            "hciCatalog"
+          ]
+        },
+        "sitting": {
+          "level": 1,
+          "summary": "14 January on Aula 2. Start time, room, duration and permitted resources unverified.",
+          "sources": [
+            "hciRules"
+          ]
+        },
+        "topics": {
+          "level": 1,
+          "summary": "Aula 1–8 provide a course baseline. Project-specific thresholds belong to Phase 3.",
+          "sources": [
+            "hciTheory",
+            "hciProject"
+          ]
+        },
+        "questions": {
+          "level": 0,
+          "summary": "No January format was found. Aula 8 outlines design and evaluation methods, not a model exam.",
+          "sources": []
+        },
+        "marking": {
+          "level": 0,
+          "summary": "Exam component weight exists; question-level marks are unverified.",
+          "sources": []
+        },
+        "paper": {
+          "level": 0,
+          "summary": "January question text unavailable in the sources checked.",
+          "sources": []
+        }
+      },
+      "domains": [
+        {
+          "topic": "Human factors, interfaces and accessibility",
+          "sources": [
+            "hciTheory",
+            "hciCatalog"
+          ],
+          "cards": "1-7,35,37-38",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            2
+          ],
+          "note": "Accessibility and basic interaction are stronger than perception/cognition and device taxonomy."
+        },
+        {
+          "topic": "Interaction models and errors",
+          "sources": [
+            "hciRules",
+            "hciTheory"
+          ],
+          "cards": "41-49",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 0,
+          "questions": []
+        },
+        {
+          "topic": "User research, interviews and task models",
+          "sources": [
+            "hciTheory"
+          ],
+          "cards": "8-15,50-57",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            1
+          ]
+        },
+        {
+          "topic": "Scenarios, usability goals and criteria",
+          "sources": [
+            "hciTheory"
+          ],
+          "cards": "46,58-62",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 1,
+          "questions": [
+            1,
+            3
+          ]
+        },
+        {
+          "topic": "Conceptual models, mapping and design heuristics",
+          "sources": [
+            "hciDesign"
+          ],
+          "cards": "4-7,18,20-22,35-36,39",
+          "concept": 1,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            2
+          ],
+          "note": "Add metaphor, mapping, constraints and systematic terminology from Aula 6."
+        },
+        {
+          "topic": "Screen design, colour, typography and wording",
+          "sources": [
+            "hciDesign",
+            "hciPrototypes"
+          ],
+          "cards": "7,13,39",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            2
+          ],
+          "note": "Colour and labeling are present. Typography, message writing and layout conventions need further work."
+        },
+        {
+          "topic": "Prototype types, fidelity and paper design",
+          "sources": [
+            "hciPrototypes"
+          ],
+          "cards": "16-17,24",
+          "concept": 2,
+          "applied": 1,
+          "diagnostic": 0,
+          "questions": [],
+          "note": "Choosing a prototype is practiced; creating or comparing one is thinner."
+        },
+        {
+          "topic": "User evaluation, facilitation and metric interpretation",
+          "sources": [
+            "hciEval"
+          ],
+          "cards": "19,23,25-33,40,52,57,60,62",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3,
+            4
+          ],
+          "note": "General evaluation transfers to theory; specific success thresholds in Q4 come from the project brief."
+        },
+        {
+          "topic": "Heuristic inspection workflow, severity and evaluators",
+          "sources": [
+            "hciEval"
+          ],
+          "cards": "18,20-22",
+          "concept": 1,
+          "applied": 1,
+          "diagnostic": 1,
+          "questions": [
+            2
+          ],
+          "note": "The deck gives a single issue diagnosis but lacks defined severity, independent evaluators and consolidation workflow."
+        },
+        {
+          "topic": "Phase 3 metrics and thresholds",
+          "sources": [
+            "hciProject"
+          ],
+          "cards": "25-34",
+          "concept": 2,
+          "applied": 2,
+          "diagnostic": 2,
+          "questions": [
+            3,
+            4
+          ],
+          "note": "Outcomes are explicitly project evidence; generic metric and test-design skills already count under user evaluation.",
+          "project_only": true
+        }
+      ]
+    }
+  ]
+}

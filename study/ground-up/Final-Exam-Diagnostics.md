@@ -2,6 +2,8 @@
 
 Take one 30–40 minute block at a time without notes. Each block contains 20 marks. Cover the worked answers below each block before starting. The marks and time are for practice.
 
+Use the [alignment audit](Final-Exam-Alignment.md) for topic coverage and the [gap drills](Exam-Gap-Drills.md) for follow-up practice. In the Statistics one-sample t exercise, assume a roughly normal population or evidence that the t procedure is appropriate.
+
 ## Web Technologies · 20 marks
 
 1. **5 marks.** Sketch HTML for an accessible room search form with capacity and a building choice. Use the correct method for a read-only search. Explain server validation and one responsive layout decision.

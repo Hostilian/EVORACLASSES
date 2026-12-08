@@ -18,6 +18,8 @@ Taught/current resources and posted syllabus determine scope. Cards and mocks ar
 
 ## How to check you can do the work
 
+Use the [final-exam alignment audit](Final-Exam-Alignment.md) to choose which decks and timed sections to study. It ranks the five course files against current teaching evidence. The [gap drills](Exam-Gap-Drills.md) address the first missing skills. Reproduce the audit with `python audit_exam_alignment.py --check`.
+
 Write the answer on paper or type code before turning an exam card. Show each calculation and its conditions in Statistics. For diagrams, sketch and explain arrows and multiplicities before revealing the answer. After three modules, attempt one block in the [timed diagnostics](Final-Exam-Diagnostics.md), give yourself the listed marks, and revisit every lost mark. Aim for two fresh no-notes attempts above 70% to check preparation. Passing still depends on the university’s assessments and practical requirements.
 
 ## Rebuild
