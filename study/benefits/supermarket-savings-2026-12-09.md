@@ -8,7 +8,7 @@ For a small one-off shopping basket (EUR 20–50), use a free loyalty account an
 
 | Option | Verified benefit | Timing / caveat | Official source |
 |---|---|---|---|
-| Clube Auchan (free) | Weekly coupon for 10% of eligible Auchan own-brand purchases as store balance; 1 point per EUR spent | Valid Portuguese personal NIF and email verification; select the coupon and identify account at checkout; credit for later shopping, not a 10% instant discount on all goods | [Club](https://www.auchan.pt/pt/clube-auchan/) · [FAQ](https://www.auchan.pt/pt/faq/informacoes-de-compra.html) · [terms](https://www.auchan.pt/pt/termos-condicoes/termos-e-condicoes.html) |
+| Clube Auchan (free) | Weekly coupon for 10% of eligible Auchan own-brand purchases as store balance; 1 point per EUR spent; 500 points earns EUR 5 coupon valid seven days | Valid Portuguese personal NIF and email verification; select the coupon and identify account at checkout; weekly coupons are issued after a purchase for later weeks, so a new account is not guaranteed a 10% coupon on its first shop; credit for later shopping, not an instant discount on all goods | [Club](https://www.auchan.pt/pt/clube-auchan/) · [FAQ](https://www.auchan.pt/pt/faq/informacoes-de-compra.html) · [terms](https://www.auchan.pt/pt/termos-condicoes/termos-e-condicoes.html) |
 | Cartão Continente (free) | Account-specific coupons and store balance | No new credit needed; check app for currently active offers | [App](https://asuaapp.cartaocontinente.pt/) · [official site](https://www.cartaocontinente.pt/) |
 | ACP / Pingo Doce | Prepaid EUR 50/100/200 store cards for EUR 45/90/180; compatible with in-store promotions | Requires paid ACP membership (Bronze EUR 4.90/month); annual credit-card dues only, shorter periods via direct debit. Gift cards valid one year, restricted to Pingo Doce; acceptance of a particular card for voucher purchase unverified | [Gift card terms](https://pingodoce.acp.pt/) · [Membership](https://vantagens.acp.pt/) · [Signup](https://www.acp.pt/novo-socio) |
 | Universo+ | EUR 20 Continente balance after qualifying EUR 20+ first purchase, end-of-month repayment, within 30 days of joining; campaign ends 31 Dec 2026 | New credit subject to approval. Official FAQ requires permanent residence authorization for non-EU nationals. NIF alone does not satisfy this. Reward not instant; avoid interest | [Campaign](https://universo.pt/) · [eligibility](https://universo.pt/faqs/o-que-e-necessario-para-aderir-ao-cartao-universo/) · [application](https://universo.pt/cartao/aderir-cartao/) |
@@ -30,7 +30,7 @@ For annual Bronze dues at EUR 58.80, annual fully redeemed prepaid spending must
 
 ## Practical checkout sequence
 
-1. Create a free Clube Auchan account using the provider's registration page; validate the email and check the weekly coupon. No credit application needed.
+1. Create a free Clube Auchan account using the provider's registration page; validate the email and check the weekly coupon; if absent, do not assume the first purchase earns 10%. No credit application needed.
 2. Check Cartão Continente offers for a cheaper equivalent basket.
 3. Identify the loyalty account and activate the applicable coupon before paying; use an existing credit card, choose EUR if asked about currency conversion, and repay in full to avoid interest.
 4. Save the receipt and verify actually earned balance, expiry and next eligible purchase. Do not count unredeemed store credit as cash savings.
