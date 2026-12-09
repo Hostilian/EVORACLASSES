@@ -1,3 +1,5 @@
+> **9 DECEMBER — SUPERMARKET SAVINGS:** [Source-checked supermarket discounts, loyalty and credit-card comparison](study/benefits/supermarket-savings-2026-12-09.md) · [Benefits index](study/benefits/index.html). Public information only; no personal eligibility or applications claimed.
+
 > **20 NOVEMBER — MOBILE BENEFITS DASHBOARD:** [Voucher/student benefit filters + frozen soup prices](study/benefits/index.html) · [Sourced detailed catalogue](study/benefits/verified-opportunities-2026-11-20.md). No grant or store stock is automatically verified at viewing time.
 
 > **20 NOVEMBER — VERIFIED BENEFITS & BUDGET FOOD:** [Education voucher deadlines, free student plans and frozen-soup comparison](study/benefits/verified-opportunities-2026-11-20.md). Public sources only; private applications and grants are not claimed.
